@@ -1,0 +1,174 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "songs": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9_-]+$"
+          },
+          "song_title": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "artist": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "album": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "\\S"
+          },
+          "version": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "\\S"
+          },
+          "genre": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "uniqueItems": true
+          },
+          "spotify_track_id": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^[A-Za-z0-9]{22}$"
+          },
+          "spotify_url": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^https://open\\.spotify\\.com/track/[A-Za-z0-9]{22}$"
+          },
+          "threads_url": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^https://(www\\.)?threads\\.(net|com)/@[^/?#\\s]+/post/[A-Za-z0-9_-]+/?$"
+          },
+          "recommendation": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "\\S"
+          },
+          "discovered_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "status": {
+            "enum": [
+              "test",
+              "pending",
+              "published",
+              "rejected"
+            ]
+          },
+          "is_test": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "id",
+          "song_title",
+          "artist",
+          "album",
+          "version",
+          "genre",
+          "spotify_track_id",
+          "spotify_url",
+          "threads_url",
+          "recommendation",
+          "discovered_at",
+          "status",
+          "is_test"
+        ],
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "is_test": {
+                  "const": true
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "status": {
+                  "const": "test"
+                },
+                "id": {
+                  "pattern": "^test-"
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "status": {
+                  "not": {
+                    "const": "test"
+                  }
+                },
+                "id": {
+                  "not": {
+                    "pattern": "^test-"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "spotify_track_id": {
+                  "type": "null"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "spotify_url": {
+                  "type": "null"
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "spotify_url": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "songs"
+  ],
+  "additionalProperties": false
+}
