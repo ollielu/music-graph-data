@@ -47,6 +47,2155 @@
       "discovered_at": "2026-12-18T21:14:03+08:00",
       "status": "test",
       "is_test": true
+    },
+    {
+      "id": "15c16638-f26c-54b3-ad7d-bf6f9ef2c280",
+      "song_title": "DEMON'S SHOT",
+      "artist": "Aiobahn +81, DEMONDICE",
+      "album": null,
+      "version": null,
+      "genre": [
+        "電子",
+        "遊戲主題曲"
+      ],
+      "spotify_track_id": "6NDdZaUIXJfto2riSCDQcQ",
+      "spotify_url": "https://open.spotify.com/track/6NDdZaUIXJfto2riSCDQcQ",
+      "threads_url": "https://www.threads.com/@ryan_wu_727/post/Dg2E6eREYt-",
+      "recommendation": "Aiobahn 的合成器 bass 與高速鼓組配上 DEMONDICE 的饒唱，副歌 hook 強烈，是遊戲主題曲式的爆發型電子。",
+      "discovered_at": "2026-12-12T19:22:38+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "fae547fa-a502-52c3-8636-8e5f0baad2df",
+      "song_title": "Vincent",
+      "artist": "Don McLean",
+      "album": null,
+      "version": null,
+      "genre": [
+        "民謠",
+        "創作歌手"
+      ],
+      "spotify_track_id": "0VNzEY1G4GLqcNx5qaaTl6",
+      "spotify_url": "https://open.spotify.com/track/0VNzEY1G4GLqcNx5qaaTl6",
+      "threads_url": "https://www.threads.com/@ching0708/post/Dg2PRPNlKVK",
+      "recommendation": "木吉他分解和弦緩慢搖曳，弦樂在背景鋪底，柔和男聲以敘事口吻唱梵谷與《星夜》，編曲克制、旋律線條綿長。",
+      "discovered_at": "2026-12-12T20:20:22+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "de623ac7-a1d4-51ea-a7c7-54dd1e6fbaaf",
+      "song_title": "坦白来说",
+      "artist": "文橘",
+      "album": null,
+      "version": null,
+      "genre": [
+        "獨立華語創作"
+      ],
+      "spotify_track_id": "0opmSuhcrW9bfGuKJx2OtQ",
+      "spotify_url": "https://open.spotify.com/track/0opmSuhcrW9bfGuKJx2OtQ",
+      "threads_url": "https://www.threads.com/@cher_qian/post/Dg2SAAnDT9Y",
+      "recommendation": "約 130 BPM 的明快節奏推進，旋律線清楚、唱腔直白輕盈，整體是帶自我接納感的獨立創作流行取向，而非排行榜式抒情編制。",
+      "discovered_at": "2026-12-12T20:28:20+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "366c3a2a-d544-553d-99c4-494fb48b69b3",
+      "song_title": "Head In The Clouds",
+      "artist": "Hayd",
+      "album": null,
+      "version": null,
+      "genre": [
+        "獨立流行",
+        "鋼琴唱作"
+      ],
+      "spotify_track_id": "3CeKc83EsgRPItgvlDHo5B",
+      "spotify_url": "https://open.spotify.com/track/3CeKc83EsgRPItgvlDHo5B",
+      "threads_url": "https://www.threads.com/@datorick/post/DPfV8Bjj70O",
+      "recommendation": "鋼琴和弦墊底、貼近耳邊的男聲主唱，副歌才慢慢疊上弦樂感的編曲，是 Hayd 典型的臥室獨立流行聽感。",
+      "discovered_at": "2026-12-12T21:43:09+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "ae1be68f-a0c2-56fc-a8e6-b6cbb4d67885",
+      "song_title": "How Long, How Low?",
+      "artist": "Chance Peña, Hayd",
+      "album": null,
+      "version": null,
+      "genre": [
+        "獨立民謠",
+        "雙人合唱"
+      ],
+      "spotify_track_id": "7IGOMg3KwOqHAvvUAPXE7B",
+      "spotify_url": "https://open.spotify.com/track/7IGOMg3KwOqHAvvUAPXE7B",
+      "threads_url": "https://www.threads.com/@datorick/post/DPfV8Bjj70O",
+      "recommendation": "木吉他指彈與兩把男聲交替合唱，編曲留白多、鼓點輕，靠和聲堆疊情緒的獨立民謠。",
+      "discovered_at": "2026-12-12T21:43:11+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "52318812-580f-584f-afeb-0dc4af6d58c0",
+      "song_title": "Take Me Out The Storm",
+      "artist": "Booker Brown",
+      "album": null,
+      "version": null,
+      "genre": [
+        "Delta 藍調",
+        "Funk"
+      ],
+      "spotify_track_id": "1SqAcLDrPBbUv1F6BD6tIs",
+      "spotify_url": "https://open.spotify.com/track/1SqAcLDrPBbUv1F6BD6tIs",
+      "threads_url": null,
+      "recommendation": "依分享貼文的 DeltaBluesFunk 標籤，粗礪電吉他 riff 搭 funk 律動的 bass 與鼓，唱腔沙啞帶藍調拖腔。",
+      "discovered_at": "2026-12-12T21:43:14+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "bcccf3c4-965a-5b23-8299-55e5fb46dae3",
+      "song_title": "rendez-vous",
+      "artist": "shytaupe",
+      "album": null,
+      "version": null,
+      "genre": [
+        "日系獨立搖滾",
+        "吉他流行"
+      ],
+      "spotify_track_id": "77mI5OSGIIPKxHXBkHOySy",
+      "spotify_url": "https://open.spotify.com/track/77mI5OSGIIPKxHXBkHOySy",
+      "threads_url": "https://www.threads.com/@hicase123/post/Dc3VqRbCai0",
+      "recommendation": "清亮吉他琶音與跳躍鼓點推進，旋律輕快好記，是シャイトープ招牌的青春感吉他流行。",
+      "discovered_at": "2026-12-12T21:43:14+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "0b389139-a140-584c-a5b4-d397c067dbee",
+      "song_title": "杪夏",
+      "artist": "クレナズム",
+      "album": null,
+      "version": null,
+      "genre": [
+        "日系獨立搖滾"
+      ],
+      "spotify_track_id": "2CtxtHFPv6BlktklptCDYd",
+      "spotify_url": "https://open.spotify.com/track/2CtxtHFPv6BlktklptCDYd",
+      "threads_url": "https://www.threads.com/@ben950044/post/Dg2ZoHgIOAZ",
+      "recommendation": "短篇幅、吉他音牆與鼓組快速推進，帶夏末疾走感的日系獨立搖滾；依分享者的現場歌單紀錄收錄。",
+      "discovered_at": "2026-12-12T21:43:16+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "1b48ccbf-8002-571f-98a4-6e94233f11a6",
+      "song_title": "prism",
+      "artist": "クレナズム",
+      "album": null,
+      "version": null,
+      "genre": [
+        "日系獨立搖滾",
+        "Dream Pop"
+      ],
+      "spotify_track_id": "7BQrTH7VOfFAU6yU7c6iDT",
+      "spotify_url": "https://open.spotify.com/track/7BQrTH7VOfFAU6yU7c6iDT",
+      "threads_url": "https://www.threads.com/@ben950044/post/Dg2ZoHgIOAZ",
+      "recommendation": "層疊吉他與殘響營造朦朧音牆，旋律線在噪音中浮沉，偏 dream pop 的獨立搖滾聽感。",
+      "discovered_at": "2026-12-12T21:43:19+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "982845bb-5cbd-56ea-bf98-1ebc3d1e11fb",
+      "song_title": "墜落",
+      "artist": "Endless",
+      "album": null,
+      "version": null,
+      "genre": [
+        "台灣獨立搖滾"
+      ],
+      "spotify_track_id": "6Iks0uFSxdc476zoW58xNA",
+      "spotify_url": "https://open.spotify.com/track/6Iks0uFSxdc476zoW58xNA",
+      "threads_url": "https://www.threads.com/@wei091012/post/C-rqzfPPsVD",
+      "recommendation": "樂團編制的電吉他與鼓組堆疊情緒張力，副歌爆發感強，依回覆推薦脈絡屬台灣獨立樂團作品。",
+      "discovered_at": "2026-12-12T21:43:23+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "90ffff5e-85fc-583e-873d-fd997ea06fa9",
+      "song_title": "永晝飛船 InSonnia (2024金牌台灣啤酒年度廣告主題曲)",
+      "artist": "SONNIE 桑尼",
+      "album": null,
+      "version": null,
+      "genre": [
+        "華語獨立流行"
+      ],
+      "spotify_track_id": "1Bp5W3DSjBaOoic2gOEzBc",
+      "spotify_url": "https://open.spotify.com/track/1Bp5W3DSjBaOoic2gOEzBc",
+      "threads_url": "https://www.threads.com/@wei091012/post/C-rqzfPPsVD",
+      "recommendation": "輕快節奏與明亮唱腔帶夏日感，編曲以流行樂團加合成器點綴；依獨立樂團徵求串的回覆推薦收錄。",
+      "discovered_at": "2026-12-12T21:43:23+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "8efcf30e-1084-58fd-a002-306cfc468888",
+      "song_title": "我可以輸",
+      "artist": "八青哥",
+      "album": null,
+      "version": null,
+      "genre": [
+        "華語獨立嘻哈"
+      ],
+      "spotify_track_id": "5xoztefPKcqG0YQ5QINmDR",
+      "spotify_url": "https://open.spotify.com/track/5xoztefPKcqG0YQ5QINmDR",
+      "threads_url": "https://www.threads.com/@wei091012/post/C-rqzfPPsVD",
+      "recommendation": "以饒舌 flow 為主軸、beat 簡潔留白，唱腔帶台式口語感的獨立嘻哈；依回覆推薦脈絡歸類。",
+      "discovered_at": "2026-12-12T21:43:23+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "83883112-f7d5-5c91-8b48-f7562f47ac79",
+      "song_title": "Resort Island : Can You Feel The Sunshine?",
+      "artist": "SEGA SOUND TEAM, Richard Jacques",
+      "album": null,
+      "version": null,
+      "genre": [
+        "遊戲原聲",
+        "90 年代 Dance-Pop"
+      ],
+      "spotify_track_id": "0w8ECuZLCUP3a9O9LpYUbo",
+      "spotify_url": "https://open.spotify.com/track/0w8ECuZLCUP3a9O9LpYUbo",
+      "threads_url": null,
+      "recommendation": "Sonic R 賽道曲，90 年代 house 鋼琴與四四拍舞曲節奏搭高亢女聲，是典型的世嘉街機式陽光 dance-pop。",
+      "discovered_at": "2026-12-12T21:43:26+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "f2d0b86e-4bcb-5f1e-968b-320cc4b86d56",
+      "song_title": "Bluebird",
+      "artist": "落日飛車 Sunset Rollercoaster",
+      "album": null,
+      "version": null,
+      "genre": [
+        "獨立",
+        "復古合成器流行"
+      ],
+      "spotify_track_id": "3jgZYDYIEthcx7BrDOzPCl",
+      "spotify_url": "https://open.spotify.com/track/3jgZYDYIEthcx7BrDOzPCl",
+      "threads_url": "https://www.threads.com/@playthenote/post/DdvUXYtn2gA",
+      "recommendation": "落日飛車招牌的滑順貝斯線與合成器墊底，吉他切分帶出夜間兜風的 groove，人聲慵懶貼在節奏後面。",
+      "discovered_at": "2026-12-13T07:29:36+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "e77743dd-cab7-5c44-ac49-31c2712571c5",
+      "song_title": "敦化南路",
+      "artist": "Gummy B",
+      "album": null,
+      "version": null,
+      "genre": [
+        "獨立嘻哈"
+      ],
+      "spotify_track_id": "5JQ27g2zVkDSLaF6GqfyWW",
+      "spotify_url": "https://open.spotify.com/track/5JQ27g2zVkDSLaF6GqfyWW",
+      "threads_url": "https://www.threads.com/@playthenote/post/DdvUXYtn2gA",
+      "recommendation": "以台北街道為場景的敘事饒舌，beat 沉穩、flow 咬字清楚，副歌旋律線把城市夜景感拉出來。",
+      "discovered_at": "2026-12-13T07:29:36+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "64409a71-aafa-5718-ac22-2752f24de57a",
+      "song_title": "那些勸我別抽菸的人都死了",
+      "artist": "someshiit 山姆",
+      "album": null,
+      "version": null,
+      "genre": [
+        "獨立嘻哈",
+        "另類"
+      ],
+      "spotify_track_id": "0btNMTx8dUUlx7Rkx63b5c",
+      "spotify_url": "https://open.spotify.com/track/0btNMTx8dUUlx7Rkx63b5c",
+      "threads_url": "https://www.threads.com/@playthenote/post/DdvUXYtn2gA",
+      "recommendation": "山姆標誌性的厭世碎念式 flow 疊在 lo-fi 感的 beat 上，歌詞密度高，情緒在自嘲與疲憊之間擺盪。",
+      "discovered_at": "2026-12-13T07:29:36+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "d151e47d-63d8-52bc-ad94-339492befa5d",
+      "song_title": "New notes",
+      "artist": "陳嫺靜",
+      "album": null,
+      "version": null,
+      "genre": [
+        "獨立流行",
+        "臥室流行"
+      ],
+      "spotify_track_id": "4PwO55sEmOZr89pNhCUFuY",
+      "spotify_url": "https://open.spotify.com/track/4PwO55sEmOZr89pNhCUFuY",
+      "threads_url": "https://www.threads.com/@playthenote/post/DdvUXYtn2gA",
+      "recommendation": "輕柔的吉他與電子節拍托著氣音唱腔，編曲留白多，像把日常碎念寫進備忘錄再哼出來。",
+      "discovered_at": "2026-12-13T07:29:36+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "2f5c8f2a-0271-5963-94ff-089984fca39c",
+      "song_title": "八",
+      "artist": "No Party For Cao Dong",
+      "album": null,
+      "version": null,
+      "genre": [
+        "獨立搖滾"
+      ],
+      "spotify_track_id": "6DQYFsOi8HcYoCuqKPYSFq",
+      "spotify_url": "https://open.spotify.com/track/6DQYFsOi8HcYoCuqKPYSFq",
+      "threads_url": "https://www.threads.com/@playthenote/post/DdvUXYtn2gA",
+      "recommendation": "草東標誌性的陰鬱吉他音牆與壓抑主唱，段落從低吟堆到爆發，鼓點沉重帶著後搖式的推進感。",
+      "discovered_at": "2026-12-13T07:29:36+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "98296da9-7f24-57f7-88b9-01e5fe2740cb",
+      "song_title": "生份的你",
+      "artist": "The Chairs",
+      "album": null,
+      "version": null,
+      "genre": [
+        "獨立民謠",
+        "台語"
+      ],
+      "spotify_track_id": "0keUZCFIzoX7InK33b3XzX",
+      "spotify_url": "https://open.spotify.com/track/0keUZCFIzoX7InK33b3XzX",
+      "threads_url": "https://www.threads.com/@playthenote/post/DdvUXYtn2gA",
+      "recommendation": "椅子樂團以木吉他與和聲為主的溫潤編曲，台語歌詞唱疏離感，旋律像午後的光慢慢移動。",
+      "discovered_at": "2026-12-13T07:29:36+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "c7e82cb3-76e5-5613-adff-ad00abea7c57",
+      "song_title": "暗流",
+      "artist": "Sorry Youth",
+      "album": null,
+      "version": null,
+      "genre": [
+        "獨立搖滾",
+        "台語"
+      ],
+      "spotify_track_id": "2JZtLMTPaS2HCf2T9FVDc6",
+      "spotify_url": "https://open.spotify.com/track/2JZtLMTPaS2HCf2T9FVDc6",
+      "threads_url": "https://www.threads.com/@playthenote/post/DdvUXYtn2gA",
+      "recommendation": "拍謝少年以台語搖滾的粗礪吉他與合唱式副歌推進，長篇幅段落堆疊出海浪般的情緒暗流。",
+      "discovered_at": "2026-12-13T07:29:36+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "b019cbc4-dfa3-56ca-922d-f5dcd4aada9d",
+      "song_title": "Space Oddity - 2015 Remaster",
+      "artist": "David Bowie",
+      "album": null,
+      "version": "2015 Remaster",
+      "genre": [
+        "藝術搖滾",
+        "民謠搖滾"
+      ],
+      "spotify_track_id": "72Z17vmmeQKAg8bptWvpVG",
+      "spotify_url": "https://open.spotify.com/track/72Z17vmmeQKAg8bptWvpVG",
+      "threads_url": "https://www.threads.com/@cloudyehour/post/Dg3ae_Jk46d",
+      "recommendation": "木吉他與 Mellotron 弦樂鋪出太空漂流感，地面控制與 Major Tom 的對話式唱腔逐漸被回音吞沒。",
+      "discovered_at": "2026-12-13T07:29:36+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "2da893c1-7eff-5c10-81f9-0a97bd9390c7",
+      "song_title": "Green Light",
+      "artist": "Jimmy de la Mar",
+      "album": null,
+      "version": null,
+      "genre": [
+        "獨立流行",
+        "groove"
+      ],
+      "spotify_track_id": "4XyzDt3jizozAKvD7VoSLl",
+      "spotify_url": "https://open.spotify.com/track/4XyzDt3jizozAKvD7VoSLl",
+      "threads_url": null,
+      "recommendation": "分享者特別點出 groove 與人聲的搭配；依藝人定位屬帶舞曲律動的獨立流行，非主流排行榜式編曲。",
+      "discovered_at": "2026-12-13T07:29:36+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "b7e92514-4804-5aca-8b92-0711f95988b7",
+      "song_title": "Married With Children",
+      "artist": "Oasis",
+      "album": null,
+      "version": null,
+      "genre": [
+        "英倫搖滾",
+        "木吉他抒情"
+      ],
+      "spotify_track_id": "2MLORSqi25PiSzUu0dZfqH",
+      "spotify_url": "https://open.spotify.com/track/2MLORSqi25PiSzUu0dZfqH",
+      "threads_url": "https://www.threads.com/@chiayi____/post/DguRPkPEogz",
+      "recommendation": "Oasis 少見的木吉他主導小品，Noel 的主唱貼近耳邊，編曲克制，與樂團平時的音牆形成對比。",
+      "discovered_at": "2026-12-13T07:29:36+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "b3e48673-3511-556d-acbd-931134d01ecf",
+      "song_title": "N Side",
+      "artist": "Steve Lacy",
+      "album": null,
+      "version": null,
+      "genre": [
+        "另類 R&B",
+        "獨立搖滾"
+      ],
+      "spotify_track_id": "12ILYlOEfWL8ei0BEgFJn0",
+      "spotify_url": "https://open.spotify.com/track/12ILYlOEfWL8ei0BEgFJn0",
+      "threads_url": "https://www.threads.com/@alienz0102/post/Dg2941mkxPn",
+      "recommendation": "鬆散的吉他 riff 與乾淨鼓組撐起慵懶 groove，Steve Lacy 近距離的假聲唱腔帶著臥室錄音的親密感。",
+      "discovered_at": "2026-12-13T09:20:16+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "7e81bc1a-966a-5091-a02d-650895c89bd5",
+      "song_title": "Ordinary",
+      "artist": "Noxezz",
+      "album": null,
+      "version": null,
+      "genre": [
+        "氛圍獨立流行"
+      ],
+      "spotify_track_id": "3aWtyRFvLMsbZnIZreZhvC",
+      "spotify_url": "https://open.spotify.com/track/3aWtyRFvLMsbZnIZreZhvC",
+      "threads_url": "https://www.threads.com/@a.k77_c.k/post/DgZzs2Qk2N_",
+      "recommendation": "依分享者描述，旋律慵懶空靈、帶夜色氛圍；以寬分類記錄，編曲以柔和人聲線條為主軸。",
+      "discovered_at": "2026-12-13T09:20:16+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "1e236419-1b50-5940-81c1-0cdc827ef65c",
+      "song_title": "My Jinji",
+      "artist": "落日飛車 Sunset Rollercoaster",
+      "album": null,
+      "version": null,
+      "genre": [
+        "獨立流行",
+        "合成器流行"
+      ],
+      "spotify_track_id": "7npPPrZEDmeHMk6mxvIeFa",
+      "spotify_url": "https://open.spotify.com/track/7npPPrZEDmeHMk6mxvIeFa",
+      "threads_url": "https://www.threads.com/@eve.lin226/post/DguvM_vmGcl",
+      "recommendation": "復古合成器 pad 與滑順貝斯線交織，鼓組 groove 緩慢搖擺，人聲帶夢幻混響，是落日飛車標誌性的城市夜色感。",
+      "discovered_at": "2026-12-13T09:20:19+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "8105268d-7c35-56d9-94ff-08bfb7986106",
+      "song_title": "Aunque no sea conmigo - 2018 Remaster",
+      "artist": "Bunbury",
+      "album": null,
+      "version": "2018 Remaster",
+      "genre": [
+        "西班牙搖滾",
+        "抒情搖滾"
+      ],
+      "spotify_track_id": "0rCxrlZhWzLy5ULIEDL3zs",
+      "spotify_url": "https://open.spotify.com/track/0rCxrlZhWzLy5ULIEDL3zs",
+      "threads_url": "https://www.threads.com/@jas_lucian_alina/post/Dg3DZXeCNOt",
+      "recommendation": "原聲吉他與弦樂鋪底，Bunbury 沙啞的嗓音在副歌推高情緒，是拉丁搖滾式的抒情編曲。",
+      "discovered_at": "2026-12-13T09:20:19+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "ea9c0fb1-493a-5d29-ad10-1a698b71f219",
+      "song_title": "SELF PORTRAIT",
+      "artist": "Ryuichi Sakamoto",
+      "album": null,
+      "version": null,
+      "genre": [
+        "電子",
+        "環境音樂"
+      ],
+      "spotify_track_id": "6IR8SzurBRkyyjBuXOARPD",
+      "spotify_url": "https://open.spotify.com/track/6IR8SzurBRkyyjBuXOARPD",
+      "threads_url": "https://www.threads.com/@dbfl29_/post/DgkYgEFEjfo",
+      "recommendation": "極簡鋼琴與電子音色緩慢展開，坂本龍一以留白與細微音色變化構築內省氛圍。",
+      "discovered_at": "2026-12-13T09:20:19+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "6026fdec-eb7b-5a27-b60c-7c0200a95da8",
+      "song_title": "エイリアンズ",
+      "artist": "KIRINJI",
+      "album": null,
+      "version": null,
+      "genre": [
+        "City Pop",
+        "AOR"
+      ],
+      "spotify_track_id": "5NclFtKE9l08xM8XhDKyzx",
+      "spotify_url": "https://open.spotify.com/track/5NclFtKE9l08xM8XhDKyzx",
+      "threads_url": "https://www.threads.com/@kurimura.t/post/DgpdaeOE6T5",
+      "recommendation": "細膩的和聲編排與爵士和弦進行，貝斯與電鋼琴的 groove 帶著都會夜晚的滑順感，是 KIRINJI 的代表作。",
+      "discovered_at": "2026-12-13T09:20:19+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "cd3de445-d1fc-52e1-b6ca-badccad78429",
+      "song_title": "色彩のブルース",
+      "artist": "EGO-WRAPPIN’",
+      "album": null,
+      "version": null,
+      "genre": [
+        "爵士",
+        "靈魂樂"
+      ],
+      "spotify_track_id": "49qV0r81Wz0vwuVvQZS6je",
+      "spotify_url": "https://open.spotify.com/track/49qV0r81Wz0vwuVvQZS6je",
+      "threads_url": "https://www.threads.com/@kurimura.t/post/DgpdaeOE6T5",
+      "recommendation": "管樂與鋼琴的爵士編制配上中納良惠帶藍調咬字的唱腔，swing 感的鼓組推動整首歌的夜店氛圍。",
+      "discovered_at": "2026-12-13T09:20:19+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "00a0b643-a647-5355-b996-879d5fb9702f",
+      "song_title": "サーカスナイト",
+      "artist": "Tavito Nanao",
+      "album": null,
+      "version": null,
+      "genre": [
+        "獨立民謠"
+      ],
+      "spotify_track_id": "1bhF1dbIKLXbVW2QupmvJl",
+      "spotify_url": "https://open.spotify.com/track/1bhF1dbIKLXbVW2QupmvJl",
+      "threads_url": "https://www.threads.com/@kurimura.t/post/DgpdaeOE6T5",
+      "recommendation": "原聲吉他與手風琴式的懷舊音色，七尾旅人沙啞而親近的唱腔像在深夜小酒館裡說故事。",
+      "discovered_at": "2026-12-13T09:20:19+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "44282bca-cf62-5fac-a757-248865e2bb83",
+      "song_title": "新しいシャツ",
+      "artist": "Taeko Onuki",
+      "album": null,
+      "version": null,
+      "genre": [
+        "City Pop"
+      ],
+      "spotify_track_id": "4tAMqMVr1z3J52K6wMvRM4",
+      "spotify_url": "https://open.spotify.com/track/4tAMqMVr1z3J52K6wMvRM4",
+      "threads_url": "https://www.threads.com/@kurimura.t/post/DgpdaeOE6T5",
+      "recommendation": "清爽的電鋼琴與弦樂編排，大貫妙子透明的嗓音在輕快 groove 上漂浮，是都會流行黃金期的質感。",
+      "discovered_at": "2026-12-13T09:20:19+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "78e1f883-049c-5229-b750-d8f78fd08470",
+      "song_title": "Foggy Moon",
+      "artist": "She Her Her Hers",
+      "album": null,
+      "version": null,
+      "genre": [
+        "dream pop",
+        "獨立"
+      ],
+      "spotify_track_id": "3UX9by2q0OFPmRRZJVHvX8",
+      "spotify_url": "https://open.spotify.com/track/3UX9by2q0OFPmRRZJVHvX8",
+      "threads_url": "https://www.threads.com/@chyyac/post/Dd9LWD8koEo",
+      "recommendation": "日系 dream pop 樂團的既有聲響：輕柔唱腔配夢幻吉他與合成器鋪底，旋律浮在霧感音牆之上。",
+      "discovered_at": "2026-12-13T21:02:45+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "1e768bc1-5083-5cec-9a0b-047b552ce161",
+      "song_title": "Echo Sound Syndrome",
+      "artist": "Moon In June",
+      "album": null,
+      "version": null,
+      "genre": [
+        "shoegaze",
+        "獨立搖滾"
+      ],
+      "spotify_track_id": "6epaDp6veDzZJXUTSUeTJZ",
+      "spotify_url": "https://open.spotify.com/track/6epaDp6veDzZJXUTSUeTJZ",
+      "threads_url": "https://www.threads.com/@chyyac/post/Dd9LWD8koEo",
+      "recommendation": "依分享者歸類的日本 shoegaze：噪音吉他牆與內省旋律並行，唱腔埋在音牆裡。",
+      "discovered_at": "2026-12-13T21:02:48+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "71f701e9-8ef7-591e-bc5c-d5d951bb1b44",
+      "song_title": "Cloudchamber",
+      "artist": "Deathprod",
+      "album": null,
+      "version": null,
+      "genre": [
+        "dark ambient",
+        "drone"
+      ],
+      "spotify_track_id": "1QucNpOUBKuGnwZfdjyOkh",
+      "spotify_url": "https://open.spotify.com/track/1QucNpOUBKuGnwZfdjyOkh",
+      "threads_url": "https://www.threads.com/@alli.thegreywitch/post/DgwjImwG_0y",
+      "recommendation": "Deathprod 以低頻 drone 與緩慢變化的音色層次著稱，幾乎無節拍，靠質地與身體感推進。",
+      "discovered_at": "2026-12-13T21:02:51+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "eb24a522-a61e-5994-a164-328ee836a0cc",
+      "song_title": "Dream Song Of The Woman",
+      "artist": "Pendant",
+      "album": null,
+      "version": null,
+      "genre": [
+        "ambient",
+        "drone"
+      ],
+      "spotify_track_id": "3aLGTrQERQAPvudtI1VEjZ",
+      "spotify_url": "https://open.spotify.com/track/3aLGTrQERQAPvudtI1VEjZ",
+      "threads_url": "https://www.threads.com/@alli.thegreywitch/post/DgwjImwG_0y",
+      "recommendation": "Pendant 為 Rafael Anton Irisarri 的 drone 計畫：長音鋪陳、幾乎無節拍，音色緩慢呼吸。",
+      "discovered_at": "2026-12-13T21:02:51+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "9eb5745d-d1b9-558a-8d48-c1b598529917",
+      "song_title": "Decay Waves",
+      "artist": "Rafael Anton Irisarri",
+      "album": null,
+      "version": null,
+      "genre": [
+        "ambient",
+        "現代古典電子"
+      ],
+      "spotify_track_id": "2BERlZsLsNrk9Dz2QhtjpR",
+      "spotify_url": "https://open.spotify.com/track/2BERlZsLsNrk9Dz2QhtjpR",
+      "threads_url": "https://www.threads.com/@alli.thegreywitch/post/DgwjImwG_0y",
+      "recommendation": "鋼琴與弦樂質感經電子處理，呈現衰減中的波浪式音牆，旋律在噪音邊緣浮沉。",
+      "discovered_at": "2026-12-13T21:02:51+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "05d1a2b2-b40c-5934-9cdc-9f3b673511a7",
+      "song_title": "Thrive On Chaos",
+      "artist": "Aril Brikha",
+      "album": null,
+      "version": null,
+      "genre": [
+        "電子",
+        "techno-ambient"
+      ],
+      "spotify_track_id": "7B8gYnWbLG50QBO9liYhdq",
+      "spotify_url": "https://open.spotify.com/track/7B8gYnWbLG50QBO9liYhdq",
+      "threads_url": "https://www.threads.com/@alli.thegreywitch/post/DgwjImwG_0y",
+      "recommendation": "Aril Brikha 以旋律性 techno 與深邃合成器 groove 聞名，在清單的純 ambient 中帶來明確律動。",
+      "discovered_at": "2026-12-13T21:02:51+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "e3ebfe47-dc10-50d3-a6ae-e6293f4b5d4f",
+      "song_title": "Strange with You",
+      "artist": "Leifur James",
+      "album": null,
+      "version": null,
+      "genre": [
+        "電子",
+        "現代古典"
+      ],
+      "spotify_track_id": "3cCJmHTrUCrZDwANHI6xuz",
+      "spotify_url": "https://open.spotify.com/track/3cCJmHTrUCrZDwANHI6xuz",
+      "threads_url": "https://www.threads.com/@alli.thegreywitch/post/DgwjImwG_0y",
+      "recommendation": "冰島音樂人 Leifur James：鋼琴、弦樂與電子節拍交織的電影感編曲，唱腔貼近而克制。",
+      "discovered_at": "2026-12-13T21:02:51+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "192d6403-7233-5c11-bdd6-87f21dbbaa36",
+      "song_title": "Beneath London - Live",
+      "artist": "Camden Hargrow",
+      "album": null,
+      "version": "Live",
+      "genre": [
+        "darkwave",
+        "synth-rock"
+      ],
+      "spotify_track_id": "1lM4S8Ke6BenvpayT4HXue",
+      "spotify_url": "https://open.spotify.com/track/1lM4S8Ke6BenvpayT4HXue",
+      "threads_url": null,
+      "recommendation": "貼文明述為 alternative synth-rock、darkwave、後龐克：陰暗合成器與吉他編制，指向 Depeche Mode／The Cure 一類聲響。",
+      "discovered_at": "2026-12-13T21:02:51+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "30a13e73-1f90-5bd3-ba1e-e8eced44787e",
+      "song_title": "Super Sonic Racing",
+      "artist": "SEGA SOUND TEAM, Richard Jacques",
+      "album": null,
+      "version": null,
+      "genre": [
+        "遊戲主題曲",
+        "dance-pop"
+      ],
+      "spotify_track_id": "4ehCvnHAuZg6PNmrBrOlUp",
+      "spotify_url": "https://open.spotify.com/track/4ehCvnHAuZg6PNmrBrOlUp",
+      "threads_url": null,
+      "recommendation": "Sonic R 原聲帶風格：明亮合成器、四拍舞曲律動與高亢女聲副歌，速度感十足。",
+      "discovered_at": "2026-12-13T21:02:51+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "6cf2a3af-cde7-5e8a-8e2f-7a388441e18a",
+      "song_title": "Radical City : Living In The City",
+      "artist": "SEGA SOUND TEAM, Richard Jacques",
+      "album": null,
+      "version": null,
+      "genre": [
+        "遊戲配樂",
+        "house-pop"
+      ],
+      "spotify_track_id": "6DmANkO1WB17OKvIHCumJE",
+      "spotify_url": "https://open.spotify.com/track/6DmANkO1WB17OKvIHCumJE",
+      "threads_url": null,
+      "recommendation": "同張 Sonic R 原聲帶的舞曲取向編曲：合成器主導、節奏輕快，女聲旋律線明亮。",
+      "discovered_at": "2026-12-13T21:02:54+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "998db9cf-c15b-50eb-bf48-bee7ab489a8f",
+      "song_title": "TURN IT UP",
+      "artist": "Lexi Riley",
+      "album": null,
+      "version": null,
+      "genre": [
+        "alt-R&B",
+        "trap-soul"
+      ],
+      "spotify_track_id": "6tdqXHCXqUbP5Z70Sgwhh0",
+      "spotify_url": "https://open.spotify.com/track/6tdqXHCXqUbP5Z70Sgwhh0",
+      "threads_url": null,
+      "recommendation": "貼文明述為 independent alt-R&B / trap-soul：trap 鼓組配 R&B 唱腔，屬非主流定位。",
+      "discovered_at": "2026-12-13T21:02:58+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "01c5c7c1-454e-567b-a24b-5ef7dddc70b8",
+      "song_title": "The Girl From Ipanema",
+      "artist": "Stan Getz, João Gilberto",
+      "album": null,
+      "version": null,
+      "genre": [
+        "Bossa nova",
+        "爵士"
+      ],
+      "spotify_track_id": "7znjbX9XdoQayIrVNdd50Z",
+      "spotify_url": "https://open.spotify.com/track/7znjbX9XdoQayIrVNdd50Z",
+      "threads_url": "https://www.threads.com/@chien_shih_min/post/Dgw7Ciiknou",
+      "recommendation": "尼龍弦吉他的切分 samba 律動打底，輕聲演唱如耳語，Stan Getz 薩克斯風在間奏接手。",
+      "discovered_at": "2026-12-13T21:03:00+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "6f7505c4-ac3c-5e2e-a2a4-4d559b081088",
+      "song_title": "但",
+      "artist": "No Party For Cao Dong",
+      "album": null,
+      "version": null,
+      "genre": [
+        "獨立搖滾"
+      ],
+      "spotify_track_id": "54hpc7UxPBdpcsC7xFKEWB",
+      "spotify_url": "https://open.spotify.com/track/54hpc7UxPBdpcsC7xFKEWB",
+      "threads_url": "https://www.threads.com/@bytheway_life/post/Dg6LE46k0jt",
+      "recommendation": "壓抑的貝斯與吉他 riff 層層堆疊，主唱近乎呢喃的唱腔在短短兩分多鐘裡累積出爆發前的緊繃感。",
+      "discovered_at": "2026-12-14T09:29:28+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "ea26ec8f-df07-563a-943d-0659d4fa323e",
+      "song_title": "New Person, Same Old Mistakes",
+      "artist": "Tame Impala",
+      "album": null,
+      "version": null,
+      "genre": [
+        "迷幻搖滾",
+        "電子"
+      ],
+      "spotify_track_id": "52ojopYMUzeNcudsoz7O9D",
+      "spotify_url": "https://open.spotify.com/track/52ojopYMUzeNcudsoz7O9D",
+      "threads_url": "https://www.threads.com/@alienz0102/post/Dg50pC_k7cK",
+      "recommendation": "合成器琶音與鬆軟的鼓機 groove 墊底，Kevin Parker 的假音在混響裡漂浮，是 Currents 時期迷幻電子化的代表作。",
+      "discovered_at": "2026-12-14T09:29:28+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "82f84117-6b37-57f3-89ed-bf335997c452",
+      "song_title": "Don't Know Why",
+      "artist": "Norah Jones",
+      "album": null,
+      "version": null,
+      "genre": [
+        "爵士人聲"
+      ],
+      "spotify_track_id": "1zNXF2svmdlNxfS5XeNUgr",
+      "spotify_url": "https://open.spotify.com/track/1zNXF2svmdlNxfS5XeNUgr",
+      "threads_url": "https://www.threads.com/@wetsm_1016/post/DfskiSJknA8",
+      "recommendation": "鋼琴三重奏的輕柔伴奏襯著 Norah Jones 帶沙啞氣音的唱腔，brush 鼓與低音提琴把 groove 推得像深夜酒吧的呼吸。",
+      "discovered_at": "2026-12-14T09:29:28+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "eaa6c1b7-6f98-5aaf-8e7a-3880eb5cd5c4",
+      "song_title": "Take Five",
+      "artist": "The Dave Brubeck Quartet",
+      "album": null,
+      "version": null,
+      "genre": [
+        "爵士",
+        "cool jazz"
+      ],
+      "spotify_track_id": "1YQWosTIljIvxAgHWTp7KP",
+      "spotify_url": "https://open.spotify.com/track/1YQWosTIljIvxAgHWTp7KP",
+      "threads_url": "https://www.threads.com/@wetsm_1016/post/DfskiSJknA8",
+      "recommendation": "5/4 拍的鋼琴 vamp 與 Paul Desmond 乾淨的中音薩克斯旋律交錯，Joe Morello 的鼓點讓奇數拍聽起來毫不卡頓。",
+      "discovered_at": "2026-12-14T09:29:28+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "9b5acce0-36b4-5eec-a7b4-081343c626a6",
+      "song_title": "Moanin'",
+      "artist": "Art Blakey & The Jazz Messengers",
+      "album": null,
+      "version": null,
+      "genre": [
+        "硬咆勃爵士"
+      ],
+      "spotify_track_id": "4Vkk3iD1VrENHJEACNddvt",
+      "spotify_url": "https://open.spotify.com/track/4Vkk3iD1VrENHJEACNddvt",
+      "threads_url": "https://www.threads.com/@wetsm_1016/post/DfskiSJknA8",
+      "recommendation": "Art Blakey 爆發力的鼓與管樂 call-and-response 你來我往，Bobby Timmons 的鋼琴 riff 是硬咆勃的招牌 groove。",
+      "discovered_at": "2026-12-14T09:29:28+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "e1820dc3-0b84-5eab-93fc-b0a3cdbe05cc",
+      "song_title": "Night And Day",
+      "artist": "Ella Fitzgerald",
+      "album": null,
+      "version": null,
+      "genre": [
+        "爵士人聲",
+        "標準曲"
+      ],
+      "spotify_track_id": "0OOzIQjNBcV4wTbb3UTbY4",
+      "spotify_url": "https://open.spotify.com/track/0OOzIQjNBcV4wTbb3UTbY4",
+      "threads_url": "https://www.threads.com/@wetsm_1016/post/DfskiSJknA8",
+      "recommendation": "Cole Porter 標準曲在 Ella 清亮靈活的唱腔下走 swing groove，樂團編制輕盈，讓她的咬字與節奏感成為主角。",
+      "discovered_at": "2026-12-14T09:29:28+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "ef889b96-ff7b-5f39-8bb8-ba96b0e8ec7e",
+      "song_title": "Shandy Gaff",
+      "artist": "sakanaction",
+      "album": null,
+      "version": null,
+      "genre": [
+        "另類搖滾",
+        "電子"
+      ],
+      "spotify_track_id": "3gyOq7JIx5VWfCdLbENtMv",
+      "spotify_url": "https://open.spotify.com/track/3gyOq7JIx5VWfCdLbENtMv",
+      "threads_url": "https://www.threads.com/@kurimura.t/post/DgpdaeOE6T5",
+      "recommendation": "サカナクション招牌的電子節拍與搖滾樂團編制交疊，合成器線條在鼓點上跳動，山口一郎的唱腔冷靜而帶推進感。",
+      "discovered_at": "2026-12-14T09:29:28+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "a5898aa3-4848-5fde-b6b5-0d819bd6ed44",
+      "song_title": "21st Century Schizoid Man - Including \"Mirrors\"",
+      "artist": "King Crimson",
+      "album": null,
+      "version": null,
+      "genre": [
+        "前衛搖滾"
+      ],
+      "spotify_track_id": "2MfrET7Nc3StKQcGoZKqr9",
+      "spotify_url": "https://open.spotify.com/track/2MfrET7Nc3StKQcGoZKqr9",
+      "threads_url": "https://www.threads.com/@rinarihotwins/post/Db-8eTlEsRw",
+      "recommendation": "失真吉他 riff 與薩克斯的尖嘯交錯，中段即興段落節奏破碎又緊繃，是 1969 年前衛搖滾的開山之作。",
+      "discovered_at": "2026-12-14T09:29:28+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "59a9d42e-1f68-5d7a-82d5-23e065ec6dff",
+      "song_title": "はーばーらいと - Remastered 2018",
+      "artist": "Yosui Inoue",
+      "album": null,
+      "version": "Remastered 2018",
+      "genre": [
+        "民謠搖滾",
+        "city pop 前身"
+      ],
+      "spotify_track_id": "7K9X7DUf87j8Hy8vcKMcRi",
+      "spotify_url": "https://open.spotify.com/track/7K9X7DUf87j8Hy8vcKMcRi",
+      "threads_url": "https://www.threads.com/@kurimura.t/post/DgpdaeOE6T5",
+      "recommendation": "井上陽水沙啞的嗓音配上帶港灣夜色感的編曲，吉他與鍵盤的留白讓旋律帶著 70 年代日本民謠搖滾的憂鬱。",
+      "discovered_at": "2026-12-14T09:29:28+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "c6fb65ee-7a2e-5061-abe4-4e32228ab1ea",
+      "song_title": "ON THE MOVE",
+      "artist": "Jun Fukamachi",
+      "album": null,
+      "version": null,
+      "genre": [
+        "爵士融合",
+        "Jazz Funk"
+      ],
+      "spotify_track_id": "4n4x9tHhgUT4BoVhBWMqav",
+      "spotify_url": "https://open.spotify.com/track/4n4x9tHhgUT4BoVhBWMqav",
+      "threads_url": "https://www.threads.com/@i_ting_l/post/DgouDQ1mBRf",
+      "recommendation": "律動感強的 bass line 帶動變化豐富的鼓點，深町純的 keyboard 與合成器在上面鋪陳即興感，70 年代爵士融合的輕盈與 funk 律動並存。",
+      "discovered_at": "2026-12-14T22:51:18+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "48a0b655-aaf8-5fca-a170-eb79f6bd0ee6",
+      "song_title": "Cool Cat",
+      "artist": "Queen",
+      "album": null,
+      "version": null,
+      "genre": [
+        "Funk Rock"
+      ],
+      "spotify_track_id": "1IC79gic67NsxLC4Ddb14W",
+      "spotify_url": "https://open.spotify.com/track/1IC79gic67NsxLC4Ddb14W",
+      "threads_url": "https://www.threads.com/@chi0232025/post/DeIjkWUj9lX",
+      "recommendation": "Queen 少見的 funk 取向深切曲：乾淨的節奏吉他切分、彈跳的 bass 與 Freddie Mercury 假音唱腔，groove 比搖滾爆發更搶戲。",
+      "discovered_at": "2026-12-14T22:51:20+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "163d1ead-a362-5543-ac37-28c3c7830755",
+      "song_title": "Fly Me To The Moon",
+      "artist": "Astrud Gilberto",
+      "album": null,
+      "version": null,
+      "genre": [
+        "Bossa Nova",
+        "爵士"
+      ],
+      "spotify_track_id": "7ilc2TB1RZXbQJyFs5qCiC",
+      "spotify_url": "https://open.spotify.com/track/7ilc2TB1RZXbQJyFs5qCiC",
+      "threads_url": "https://www.threads.com/@mentimun77/post/DgyN0tuExu1",
+      "recommendation": "Astrud Gilberto 標誌性的輕柔氣聲唱腔配上 bossa nova 的切分吉他與刷鼓律動，把爵士標準曲唱得像耳邊低語。",
+      "discovered_at": "2026-12-14T22:51:22+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "df1448bf-0557-5370-a209-efe46002d1a9",
+      "song_title": "Miracle cut",
+      "artist": "The world is against you",
+      "album": null,
+      "version": null,
+      "genre": [
+        "Shoegaze",
+        "Emo Indie"
+      ],
+      "spotify_track_id": "2TD1hbrE43JI0FWbbTSxO6",
+      "spotify_url": "https://open.spotify.com/track/2TD1hbrE43JI0FWbbTSxO6",
+      "threads_url": "https://www.threads.com/@twiay__/post/Dg7LxISljxL",
+      "recommendation": "依分享者的 emo、shoegaze、hardcore 標籤，是吉他音牆與夢幻旋律交疊的獨立搖滾取向。",
+      "discovered_at": "2026-12-14T22:51:24+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "d4432566-c182-5d91-8136-7f9ea2c8129a",
+      "song_title": "Le Freak",
+      "artist": "CHIC",
+      "album": null,
+      "version": null,
+      "genre": [
+        "Disco Funk"
+      ],
+      "spotify_track_id": "4qL9VYPB4XwJKAOq4xn2Mh",
+      "spotify_url": "https://open.spotify.com/track/4qL9VYPB4XwJKAOq4xn2Mh",
+      "threads_url": "https://www.threads.com/@jenniferhsieh_/post/DewfImwkti-",
+      "recommendation": "Nile Rodgers 標誌性的悶音切分吉他 riff 搭上 Bernard Edwards 流動的 bass line，是 disco funk 的教科書級 groove。",
+      "discovered_at": "2026-12-14T22:51:27+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "e27983a3-5eb4-5181-b9ce-243f466abf17",
+      "song_title": "Doing It Too",
+      "artist": "Rochelle Jordan",
+      "album": null,
+      "version": null,
+      "genre": [
+        "另類 R&B",
+        "電子"
+      ],
+      "spotify_track_id": "0EjSsH1ndy3t5JYiq4vI4K",
+      "spotify_url": "https://open.spotify.com/track/0EjSsH1ndy3t5JYiq4vI4K",
+      "threads_url": "https://www.threads.com/@simplyymimii/post/Dg2ksxoEeVF",
+      "recommendation": "Rochelle Jordan 把 R&B 唱腔放在帶 UK garage 與電子律動感的製作上，鼓組彈跳、合成器墊底冷冽，是地下電子與另類 R&B 的交界。",
+      "discovered_at": "2026-12-14T22:51:29+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "7ad7b5c5-7217-5ba7-9988-797388108284",
+      "song_title": "Warmest Shade Of Blue",
+      "artist": "Snoh Aalegra",
+      "album": null,
+      "version": null,
+      "genre": [
+        "另類 R&B",
+        "Soul"
+      ],
+      "spotify_track_id": "5HkL9rLues3DuktirxYuhX",
+      "spotify_url": "https://open.spotify.com/track/5HkL9rLues3DuktirxYuhX",
+      "threads_url": "https://www.threads.com/@simplyymimii/post/Dg2ksxoEeVF",
+      "recommendation": "溫暖的 Rhodes 式和弦與緩慢搖擺的鼓點襯托 Snoh Aalegra 帶煙嗓的靈魂唱腔，編曲留白多、情緒濃。",
+      "discovered_at": "2026-12-14T22:51:29+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "e529ed39-877a-55ba-8bb0-6e62c0041721",
+      "song_title": "Headlights",
+      "artist": "In Color",
+      "album": null,
+      "version": null,
+      "genre": [
+        "獨立搖滾"
+      ],
+      "spotify_track_id": "7G2u32iWqPhkg2u1z4WCZP",
+      "spotify_url": "https://open.spotify.com/track/7G2u32iWqPhkg2u1z4WCZP",
+      "threads_url": "https://www.threads.com/@simplyymimii/post/Dg2ksxoEeVF",
+      "recommendation": "In Color 的吉他流行搖滾取向：明亮的吉他線條配上直進的鼓點與年輕感主唱，依樂團既有風格屬獨立搖滾／indie pop 一側。",
+      "discovered_at": "2026-12-14T22:51:29+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "fa9f6f6f-6464-538b-a355-63fd82d78fb9",
+      "song_title": "Tsuki no Wan",
+      "artist": "sakanaction",
+      "album": null,
+      "version": null,
+      "genre": [
+        "另類搖滾",
+        "電子"
+      ],
+      "spotify_track_id": "29QmgPpVOUTZq8sQbobcku",
+      "spotify_url": "https://open.spotify.com/track/29QmgPpVOUTZq8sQbobcku",
+      "threads_url": "https://www.threads.com/@onigiri_daisuki_8108/post/Dg4bDNxE1bm",
+      "recommendation": "sakanaction 把搖滾樂團編制與電子舞曲律動揉在一起，合成器琶音與四四拍推進下是山口一郎冷靜的旋律線。",
+      "discovered_at": "2026-12-14T22:51:29+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "bf5c7fd7-3c13-59cb-8a38-ba05b0d22564",
+      "song_title": "MOON",
+      "artist": "SIAM SHADE",
+      "album": null,
+      "version": null,
+      "genre": [
+        "搖滾",
+        "Visual Kei"
+      ],
+      "spotify_track_id": "1oJdhw23h5RFkKg8UjsdEJ",
+      "spotify_url": "https://open.spotify.com/track/1oJdhw23h5RFkKg8UjsdEJ",
+      "threads_url": "https://www.threads.com/@onigiri_daisuki_8108/post/Dg4bDNxE1bm",
+      "recommendation": "SIAM SHADE 的硬搖滾編制：雙吉他 riff 與高音域主唱推進，副歌旋律感強，是 90 年代 visual kei 搖滾的典型聲音。",
+      "discovered_at": "2026-12-14T22:51:29+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "0859c69b-5828-5cac-82bd-6a5447c96d95",
+      "song_title": "Lonely",
+      "artist": "Adolfo Viguera",
+      "album": null,
+      "version": null,
+      "genre": [
+        "新古典",
+        "鋼琴器樂"
+      ],
+      "spotify_track_id": "0eF3m0pCjWsoEu7KG2L1uQ",
+      "spotify_url": "https://open.spotify.com/track/0eF3m0pCjWsoEu7KG2L1uQ",
+      "threads_url": null,
+      "recommendation": "分享者標註 piano 與 neoclassical：以細膩鋼琴旋律為主的器樂小品，編曲極簡、留白多，適合放空聆聽。",
+      "discovered_at": "2026-12-14T22:51:29+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "a08df941-3e5e-54fd-bf99-d43ff7ae677c",
+      "song_title": "葬禮播放清單",
+      "artist": "Our Shame",
+      "album": null,
+      "version": null,
+      "genre": [
+        "獨立民謠"
+      ],
+      "spotify_track_id": "6kUEhBvg2vuvmCqZKRYvhO",
+      "spotify_url": "https://open.spotify.com/track/6kUEhBvg2vuvmCqZKRYvhO",
+      "threads_url": "https://www.threads.com/@wei091012/post/C-rqzfPPsVD",
+      "recommendation": "台灣獨立樂團凹與山（Our Shame）的作品，依其既有風格以木吉他與人聲為主、編曲克制，帶民謠敘事感。",
+      "discovered_at": "2026-12-15T11:15:01+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "38991a16-87b5-58b5-b7aa-1c325d32e710",
+      "song_title": "背供白",
+      "artist": "楊易修",
+      "album": null,
+      "version": null,
+      "genre": [
+        "跨界融合",
+        "歌仔戲概念"
+      ],
+      "spotify_track_id": "4awQYFbOprCn1a7dlhiDQj",
+      "spotify_url": "https://open.spotify.com/track/4awQYFbOprCn1a7dlhiDQj",
+      "threads_url": "https://www.threads.com/@samewliu/post/Dg8vsxpEymI",
+      "recommendation": "出自歌仔戲跨界概念專輯《野臺語言》，分享者提到專輯融合爵士、森巴、搖滾、電子與 Trip Hop，並使用大量傳統樂器與民俗元素。",
+      "discovered_at": "2026-12-15T11:15:01+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "6d178166-bc31-5037-8125-71debc5f4746",
+      "song_title": "螺旋 - RASEN",
+      "artist": "9Lana",
+      "album": null,
+      "version": null,
+      "genre": [
+        "日本另類流行"
+      ],
+      "spotify_track_id": "46B70zbvWffi3pnCDNpCBH",
+      "spotify_url": "https://open.spotify.com/track/46B70zbvWffi3pnCDNpCBH",
+      "threads_url": "https://www.threads.com/@salome.serenity/post/Dgxump2k6mU",
+      "recommendation": "依 9Lana 既有風格：電子節拍與合成器襯底，配上慵懶貼耳的唱腔，屬於另類流行／R&B 取向。",
+      "discovered_at": "2026-12-15T11:15:04+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "2a0aff8b-ef35-5b21-bc6c-bd344f781bff",
+      "song_title": "Heart",
+      "artist": "Kenta204",
+      "album": null,
+      "version": null,
+      "genre": [
+        "電子",
+        "hyperpop"
+      ],
+      "spotify_track_id": "6CDTIOwhlTUcFnTlLKBL07",
+      "spotify_url": "https://open.spotify.com/track/6CDTIOwhlTUcFnTlLKBL07",
+      "threads_url": "https://www.threads.com/@for_my_picks/post/DUTdgDsk47S",
+      "recommendation": "獨立電子音樂人 Kenta204 的作品（分享清單標註 feat. Ninajirachi），依其既有風格是明亮合成器與跳躍節拍的 hyperpop 取向電子。",
+      "discovered_at": "2026-12-15T11:15:04+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "1990d1c8-f01e-5707-b908-30b4e9504160",
+      "song_title": "Relay",
+      "artist": "Gooooose",
+      "album": null,
+      "version": null,
+      "genre": [
+        "獨立電子"
+      ],
+      "spotify_track_id": "3PL4dUCR9RlAPpZ26xTtdr",
+      "spotify_url": "https://open.spotify.com/track/3PL4dUCR9RlAPpZ26xTtdr",
+      "threads_url": "https://www.threads.com/@for_my_picks/post/DUTdgDsk47S",
+      "recommendation": "中國獨立電子音樂人 Gooooose 的作品，分享者聽感形容為奇奇怪怪的彈簧床，屬實驗取向的電子編曲。",
+      "discovered_at": "2026-12-15T11:15:06+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "53b3ff27-2936-50a2-a07f-e7cae97ecad5",
+      "song_title": "Limited Space",
+      "artist": "Yellow Swans",
+      "album": null,
+      "version": null,
+      "genre": [
+        "noise",
+        "drone"
+      ],
+      "spotify_track_id": "1UTm1iOn5dyA1VShiuTONx",
+      "spotify_url": "https://open.spotify.com/track/1UTm1iOn5dyA1VShiuTONx",
+      "threads_url": "https://www.threads.com/@alli.thegreywitch/post/DgwjImwG_0y",
+      "recommendation": "失真吉他與電子噪音堆成緩慢膨脹的音牆，沒有明確節拍，靠音色密度與回授的變化推進。",
+      "discovered_at": "2026-12-15T21:02:57+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "84d96c99-1b0d-5629-bfaa-0f80f19e9d5d",
+      "song_title": "Vibrant color",
+      "artist": "Chihei Hatakeyama, Hakobune",
+      "album": null,
+      "version": null,
+      "genre": [
+        "ambient",
+        "器樂"
+      ],
+      "spotify_track_id": "74FsBoeYeAcdNHzkAIDt47",
+      "spotify_url": "https://open.spotify.com/track/74FsBoeYeAcdNHzkAIDt47",
+      "threads_url": "https://www.threads.com/@alli.thegreywitch/post/DgwjImwG_0y",
+      "recommendation": "長達二十多分鐘的環境器樂，延音吉他與電子音墊以極慢的速度層層交疊，幾乎沒有律動，重點在音色的微妙漂移。",
+      "discovered_at": "2026-12-15T21:02:57+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "cfd9f1a2-8548-5819-9553-6ac24f62f1cf",
+      "song_title": "Apocalypse",
+      "artist": "Cigarettes After Sex",
+      "album": null,
+      "version": null,
+      "genre": [
+        "dream pop",
+        "indie"
+      ],
+      "spotify_track_id": "1oAwsWBovWRIp7qLMGPIet",
+      "spotify_url": "https://open.spotify.com/track/1oAwsWBovWRIp7qLMGPIet",
+      "threads_url": "https://www.threads.com/@toothlessallears/post/De6ysXxgswg",
+      "recommendation": "緩慢的鼓點與大量殘響的吉他琶音鋪底，氣聲唱腔貼在混音前方，整體是夜晚感強烈的迷濛慢板。",
+      "discovered_at": "2026-12-15T21:02:57+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "f1c90370-aeb0-5b68-b48d-18faa3cafefa",
+      "song_title": "Shadow of a man",
+      "artist": "Stuart Mealor",
+      "album": null,
+      "version": null,
+      "genre": [
+        "獨立搖滾"
+      ],
+      "spotify_track_id": "5DGn3RM5DIhH972Mebeval",
+      "spotify_url": "https://open.spotify.com/track/5DGn3RM5DIhH972Mebeval",
+      "threads_url": null,
+      "recommendation": "以吉他為主的獨立搖滾編制，分享者自述受澳洲搖滾影響，聽感偏直白的樂團推進而非精緻流行製作。",
+      "discovered_at": "2026-12-15T21:03:00+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "5044ee03-ab08-54df-b6ca-9f65887f5e7b",
+      "song_title": "Beer and Women",
+      "artist": "Jan Valta, Adam Sporka",
+      "album": null,
+      "version": null,
+      "genre": [
+        "遊戲配樂",
+        "民謠風管弦"
+      ],
+      "spotify_track_id": "1d9Ke0zCCE0xJoyv9VGw60",
+      "spotify_url": "https://open.spotify.com/track/1d9Ke0zCCE0xJoyv9VGw60",
+      "threads_url": null,
+      "recommendation": "中世紀題材遊戲配樂，弦樂與木管帶著酒館民謠的輕快律動，旋律線條簡單直接、畫面感強。",
+      "discovered_at": "2026-12-15T21:03:04+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "7031c315-5008-5605-afd1-d30afad93342",
+      "song_title": "夢中相見",
+      "artist": "昭霖",
+      "album": null,
+      "version": null,
+      "genre": [
+        "電子",
+        "台語另類"
+      ],
+      "spotify_track_id": "7lpnSZZcVZOJEreIurVIOs",
+      "spotify_url": "https://open.spotify.com/track/7lpnSZZcVZOJEreIurVIOs",
+      "threads_url": "https://www.threads.com/@samewliu/post/Dg_W5ZSAYwl",
+      "recommendation": "分享者形容為電子迷幻路線的台語創作，合成器音牆與另類唱腔是主要聽感來源。",
+      "discovered_at": "2026-12-16T09:04:28+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "fd717fa7-c4ff-5eef-b5a7-3f383680aad4",
+      "song_title": "Outro Lugar",
+      "artist": "Toco",
+      "album": null,
+      "version": null,
+      "genre": [
+        "Bossa Nova",
+        "巴西爵士"
+      ],
+      "spotify_track_id": "11NkxJtowfjaJksJbjYAS0",
+      "spotify_url": "https://open.spotify.com/track/11NkxJtowfjaJksJbjYAS0",
+      "threads_url": "https://www.threads.com/@lighthouse_hobo/post/Dg_Vr5nFRIk",
+      "recommendation": "尼龍弦吉他與輕柔打擊的 bossa nova groove，Roberto Menescal 全面參與的 neo-bossa 編制。",
+      "discovered_at": "2026-12-16T09:04:28+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "faaa663a-b858-54fa-a997-7253de739eab",
+      "song_title": "Crying Over You ◐",
+      "artist": "HONNE",
+      "album": null,
+      "version": null,
+      "genre": [
+        "獨立電子",
+        "R&B"
+      ],
+      "spotify_track_id": "7i1pavASRUZk62ejaUIESa",
+      "spotify_url": "https://open.spotify.com/track/7i1pavASRUZk62ejaUIESa",
+      "threads_url": "https://www.threads.com/@bleulin/post/Dg-tHpfOedq",
+      "recommendation": "HONNE 招牌的溫暖合成器與鬆弛節奏，電子流行編曲襯著近距離的靈魂唱腔。",
+      "discovered_at": "2026-12-16T09:04:28+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "5565c6ab-20e0-55ce-b713-2b59339594f7",
+      "song_title": "還要再見",
+      "artist": "GJ",
+      "album": null,
+      "version": null,
+      "genre": [
+        "獨立流行",
+        "唱作人"
+      ],
+      "spotify_track_id": "41SjDjjoOBx6Awr4HD4cEZ",
+      "spotify_url": "https://open.spotify.com/track/41SjDjjoOBx6Awr4HD4cEZ",
+      "threads_url": "https://www.threads.com/@salome.serenity/post/Dgxump2k6mU",
+      "recommendation": "以鋼琴與弦樂鋪陳的抒情唱作編曲，蔣卓嘉（GJ）的細膩假音是主軸。",
+      "discovered_at": "2026-12-16T09:04:28+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "9d1a3aa8-6be9-5f22-839f-92f01a3bbe3d",
+      "song_title": "尋找",
+      "artist": "黃烱銘Jiong",
+      "album": null,
+      "version": null,
+      "genre": [
+        "獨立民謠",
+        "唱作人"
+      ],
+      "spotify_track_id": "7FIZVa5Him2GZ7r9UvOT84",
+      "spotify_url": "https://open.spotify.com/track/7FIZVa5Him2GZ7r9UvOT84",
+      "threads_url": "https://www.threads.com/@salome.serenity/post/Dgxump2k6mU",
+      "recommendation": "吉他主導的溫柔編曲與低聲吟唱，分享者形容為深夜陪伴曲。",
+      "discovered_at": "2026-12-16T09:04:28+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "de4ff58c-d527-5f85-b69a-3744a8589aff",
+      "song_title": "Favorite!",
+      "artist": "GOOD BYE APRIL",
+      "album": null,
+      "version": null,
+      "genre": [
+        "日系獨立搖滾",
+        "city pop 影響"
+      ],
+      "spotify_track_id": "5PTEJUik5L4MphS8iOngPt",
+      "spotify_url": "https://open.spotify.com/track/5PTEJUik5L4MphS8iOngPt",
+      "threads_url": "https://www.threads.com/@nexaria.music/post/Dg3uJMKiBS8",
+      "recommendation": "清亮吉他切分與合成器襯底的日系獨立搖滾，帶 city pop 的明亮律動。",
+      "discovered_at": "2026-12-16T09:04:28+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "7f78741a-413c-5324-82f6-003ce9072452",
+      "song_title": "英雄のススメ",
+      "artist": "Sakurashimeji",
+      "album": null,
+      "version": null,
+      "genre": [
+        "日系民謠二重唱"
+      ],
+      "spotify_track_id": "10oqC3YhKFbYpsfvd3lFQC",
+      "spotify_url": "https://open.spotify.com/track/10oqC3YhKFbYpsfvd3lFQC",
+      "threads_url": "https://www.threads.com/@toco3desu/post/DgzdIo0j-gr",
+      "recommendation": "木吉他與雙人合聲的民謠編制，旋律輕快、和聲層次是主要聽點。",
+      "discovered_at": "2026-12-16T09:04:28+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "7df5f5d5-b829-5470-a3d3-475be141699e",
+      "song_title": "500 PS",
+      "artist": "Bonez MC, RAF Camora",
+      "album": null,
+      "version": null,
+      "genre": [
+        "德語嘻哈",
+        "trap"
+      ],
+      "spotify_track_id": "4UOXo3xWnxYdTf3sFyRaUG",
+      "spotify_url": "https://open.spotify.com/track/4UOXo3xWnxYdTf3sFyRaUG",
+      "threads_url": "https://www.threads.com/@rongoouu/post/DapeyzAEUfH",
+      "recommendation": "低沉 808 與 trap 鼓組上的德語饒舌雙人輪唱，節奏推進感強。",
+      "discovered_at": "2026-12-16T09:04:28+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "51b0feac-6337-55ff-ae3a-0814d3f2e699",
+      "song_title": "Mentalité",
+      "artist": "Baby Gang",
+      "album": null,
+      "version": null,
+      "genre": [
+        "義語嘻哈",
+        "trap"
+      ],
+      "spotify_track_id": "6bgI3JZPDLm6gDE75utatQ",
+      "spotify_url": "https://open.spotify.com/track/6bgI3JZPDLm6gDE75utatQ",
+      "threads_url": "https://www.threads.com/@rongoouu/post/DapeyzAEUfH",
+      "recommendation": "陰鬱鋼琴 loop 與 trap 鼓組，Baby Gang 的義語饒舌咬字緊密。",
+      "discovered_at": "2026-12-16T09:04:31+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "fd95b39b-bd53-5cf6-848b-c4254cef0074",
+      "song_title": "Thru The Mud",
+      "artist": "Macaulay Rock",
+      "album": null,
+      "version": null,
+      "genre": [
+        "地下嘻哈",
+        "Detroit hip-hop"
+      ],
+      "spotify_track_id": "57xBbweMuxEcG80I3vDnwk",
+      "spotify_url": "https://open.spotify.com/track/57xBbweMuxEcG80I3vDnwk",
+      "threads_url": null,
+      "recommendation": "底特律地下嘻哈的粗礪鼓組與直白饒舌，分享者標示 underground hip-hop。",
+      "discovered_at": "2026-12-16T09:04:33+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "7f43dd65-d69a-5424-9c31-5045f9d1f25b",
+      "song_title": "水沒之都 A Drowning City",
+      "artist": "荒山茉莉 Molly in Mountain",
+      "album": null,
+      "version": null,
+      "genre": [
+        "後搖滾"
+      ],
+      "spotify_track_id": "6bLhqsgOqpeEslJVl3ceXV",
+      "spotify_url": "https://open.spotify.com/track/6bLhqsgOqpeEslJVl3ceXV",
+      "threads_url": "https://www.threads.com/@chyyac/post/DeAGvaLkq1M",
+      "recommendation": "長篇器樂編制，吉他音牆與鼓組緩慢堆疊出潮汐般的動態起伏，依分享者後搖私藏清單定位。",
+      "discovered_at": "2026-12-16T21:03:06+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "bed7ae92-f8db-5dbb-8ccc-04617d306906",
+      "song_title": "海平面",
+      "artist": "禾山",
+      "album": null,
+      "version": null,
+      "genre": [
+        "後搖滾",
+        "器樂"
+      ],
+      "spotify_track_id": "3kSma9Vb2scvbBhSo5ifVj",
+      "spotify_url": "https://open.spotify.com/track/3kSma9Vb2scvbBhSo5ifVj",
+      "threads_url": "https://www.threads.com/@chyyac/post/DeAGvaLkq1M",
+      "recommendation": "以器樂鋪陳與緩慢推進的旋律線營造海面般開闊感，依分享者後搖私藏清單定位。",
+      "discovered_at": "2026-12-16T21:03:09+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "26c013d3-1aaa-50b5-99ba-1cdf18a37dcd",
+      "song_title": "When the Snow Fades",
+      "artist": "Triple Deer",
+      "album": null,
+      "version": null,
+      "genre": [
+        "後搖滾"
+      ],
+      "spotify_track_id": "41nI6HhsHP0UjahWKsGiFU",
+      "spotify_url": "https://open.spotify.com/track/41nI6HhsHP0UjahWKsGiFU",
+      "threads_url": "https://www.threads.com/@chyyac/post/DeAGvaLkq1M",
+      "recommendation": "清亮吉他琶音與漸強的鼓點交織，冬日意象下是典型的後搖情緒爬升，依分享者後搖私藏清單定位。",
+      "discovered_at": "2026-12-16T21:03:12+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "1167d94c-ea7a-5bfb-8b12-c46ef8cb53be",
+      "song_title": "Family Christmas",
+      "artist": "ERWA MUSIC",
+      "album": null,
+      "version": null,
+      "genre": [
+        "獨立聖誕流行"
+      ],
+      "spotify_track_id": "6ry4sNNjUUSJr63BuCxC3F",
+      "spotify_url": "https://open.spotify.com/track/6ry4sNNjUUSJr63BuCxC3F",
+      "threads_url": null,
+      "recommendation": "獨立製作的聖誕主題歌曲，溫暖人聲與節慶編曲為主，分享者稱其收錄於獨立聖誕歌單。",
+      "discovered_at": "2026-12-16T21:03:14+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "f7957588-7bbe-5852-ab7b-8da977f6b680",
+      "song_title": "Le trottoir d'en face",
+      "artist": "Ulysse",
+      "album": null,
+      "version": null,
+      "genre": [
+        "法語獨立香頌"
+      ],
+      "spotify_track_id": "3QaKypA7brD6d25BkKmGHu",
+      "spotify_url": "https://open.spotify.com/track/3QaKypA7brD6d25BkKmGHu",
+      "threads_url": null,
+      "recommendation": "法語人聲主導的獨立香頌取向，分享者強調其尊重與善意的歌詞訊息，編曲以抒情鋪陳為主。",
+      "discovered_at": "2026-12-16T21:03:14+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "fd354cfd-162e-5b32-896f-74fb2392faef",
+      "song_title": "Sutphin Boulevard",
+      "artist": "Blood Orange",
+      "album": null,
+      "version": null,
+      "genre": [
+        "獨立 R&B",
+        "art pop"
+      ],
+      "spotify_track_id": "3JmepPKzEIFMgvj5PLQFyr",
+      "spotify_url": "https://open.spotify.com/track/3JmepPKzEIFMgvj5PLQFyr",
+      "threads_url": "https://www.threads.com/@stitchlin_/post/DhB3yd2D2iG",
+      "recommendation": "鬆散的鼓機 groove 配上帶回音的吉他與假音吟唱，編曲留白很多，夜裡聽有迷幻又親密的氛圍。",
+      "discovered_at": "2026-12-17T09:40:05+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "d2a62fc6-6b41-5fa6-bcbc-9ddf30457804",
+      "song_title": "ナイトクルージング",
+      "artist": "Fishmans",
+      "album": null,
+      "version": null,
+      "genre": [
+        "dub",
+        "dream pop",
+        "獨立搖滾"
+      ],
+      "spotify_track_id": "36Thm3dOVuCR4SFyzwJioN",
+      "spotify_url": "https://open.spotify.com/track/36Thm3dOVuCR4SFyzwJioN",
+      "threads_url": "https://www.threads.com/@rita_drink2/post/DakltKWGq5u",
+      "recommendation": "深沉有彈性的貝斯線撐起 dub 式的空間感，吉他與人聲都浸在長殘響裡，像深夜漂浮的巡航。",
+      "discovered_at": "2026-12-17T09:40:08+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "2112aa87-d3c0-53c9-8cc0-6e26180ec841",
+      "song_title": "かつて..。",
+      "artist": "EGO-WRAPPIN’",
+      "album": null,
+      "version": null,
+      "genre": [
+        "爵士",
+        "soul 抒情"
+      ],
+      "spotify_track_id": "3uOO0E90DPstIsQBQCYWQX",
+      "spotify_url": "https://open.spotify.com/track/3uOO0E90DPstIsQBQCYWQX",
+      "threads_url": "https://www.threads.com/@rita_drink2/post/DakltKWGq5u",
+      "recommendation": "依演出者既有風格：爵士與 soul 的編制底下是帶昭和歌謠腔的唱法，節奏放得很慢、情緒濃。",
+      "discovered_at": "2026-12-17T09:40:08+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "b73aa08e-8e6c-5f1e-bcb4-282bfb75d22d",
+      "song_title": "大停電の夜に",
+      "artist": "cero",
+      "album": null,
+      "version": null,
+      "genre": [
+        "獨立流行",
+        "city pop 復興"
+      ],
+      "spotify_track_id": "6CjB12kT2vULw06QbY0iLV",
+      "spotify_url": "https://open.spotify.com/track/6CjB12kT2vULw06QbY0iLV",
+      "threads_url": "https://www.threads.com/@rita_drink2/post/DakltKWGq5u",
+      "recommendation": "緊實的節奏組與銅管點綴出都會感 groove，人聲輕盈地浮在上面，是現代日系獨立流行的代表聽感。",
+      "discovered_at": "2026-12-17T09:40:08+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "39944114-fa1a-51c3-9637-9484793cb94b",
+      "song_title": "Bara no hana (Flower of roses)",
+      "artist": "Quruli",
+      "album": null,
+      "version": null,
+      "genre": [
+        "獨立搖滾",
+        "folk rock"
+      ],
+      "spotify_track_id": "3Baao6PvolnviL80NdwPCJ",
+      "spotify_url": "https://open.spotify.com/track/3Baao6PvolnviL80NdwPCJ",
+      "threads_url": "https://www.threads.com/@rita_drink2/post/DakltKWGq5u",
+      "recommendation": "木吉他刷弦與鋼琴鋪底，旋律樸素直接，是くるり早期帶民謠氣質的獨立搖滾。",
+      "discovered_at": "2026-12-17T09:40:08+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "12a4ca00-c163-5f37-b5cc-9bb879aa03ed",
+      "song_title": "なぜか今日は",
+      "artist": "The Birthday",
+      "album": null,
+      "version": null,
+      "genre": [
+        "garage rock",
+        "blues rock"
+      ],
+      "spotify_track_id": "2jkV1mwmGJ3U4cnwHJIMKg",
+      "spotify_url": "https://open.spotify.com/track/2jkV1mwmGJ3U4cnwHJIMKg",
+      "threads_url": "https://www.threads.com/@rita_drink2/post/DakltKWGq5u",
+      "recommendation": "粗糙的吉他 riff 與沙啞人聲直來直往，節奏組不修邊幅，是 The Birthday 的車庫搖滾聽感。",
+      "discovered_at": "2026-12-17T09:40:08+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "c0db0494-bb21-5983-99f2-7e2c70dbbef4",
+      "song_title": "Reborn",
+      "artist": "syrup16g",
+      "album": null,
+      "version": null,
+      "genre": [
+        "另類搖滾"
+      ],
+      "spotify_track_id": "24tlnrN09qz2f9Q1Mu6fuZ",
+      "spotify_url": "https://open.spotify.com/track/24tlnrN09qz2f9Q1Mu6fuZ",
+      "threads_url": "https://www.threads.com/@rita_drink2/post/DakltKWGq5u",
+      "recommendation": "安靜段落與爆發段落的落差明顯，人聲脆弱而緊繃，是日系另類搖滾典型的情緒張力。",
+      "discovered_at": "2026-12-17T09:40:08+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "f804ae47-6491-5a99-82cd-1820c8c4bbfe",
+      "song_title": "月の恋人",
+      "artist": "Polaris",
+      "album": null,
+      "version": null,
+      "genre": [
+        "獨立流行",
+        "dub 影響"
+      ],
+      "spotify_track_id": "2naiLX41oofml57RnEdJ6W",
+      "spotify_url": "https://open.spotify.com/track/2naiLX41oofml57RnEdJ6W",
+      "threads_url": "https://www.threads.com/@rita_drink2/post/DakltKWGq5u",
+      "recommendation": "貝斯主導的鬆散律動配上寬敞的吉他空間，延續 Fishmans 系的漂浮感但更輕盈。",
+      "discovered_at": "2026-12-17T09:40:08+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "c238bbd4-c6a7-5486-8c01-9d23d9668205",
+      "song_title": "trees for the woods",
+      "artist": "Amie Blu",
+      "album": null,
+      "version": null,
+      "genre": [
+        "獨立",
+        "另類 R&B"
+      ],
+      "spotify_track_id": "4FXQTLl5v1jlaLvrp16mFk",
+      "spotify_url": "https://open.spotify.com/track/4FXQTLl5v1jlaLvrp16mFk",
+      "threads_url": "https://www.threads.com/@featuringeli/post/DdLAjEgk58D",
+      "recommendation": "紮實吉他與鼓組鋪底，貼近耳邊的柔和唱腔帶深夜暢談感",
+      "discovered_at": "2026-12-17T21:28:50+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "26fc4a1c-324c-5a49-82f9-3a0e74cc81ac",
+      "song_title": "Kortege",
+      "artist": "Our Last Hope Lost Hope",
+      "album": null,
+      "version": null,
+      "genre": [
+        "後搖",
+        "電影感器樂"
+      ],
+      "spotify_track_id": "5K8FCl8xK0EfKLAhlCxaOz",
+      "spotify_url": "https://open.spotify.com/track/5K8FCl8xK0EfKLAhlCxaOz",
+      "threads_url": "https://www.threads.com/@chyyac/post/DeG9Q8fkvlh",
+      "recommendation": "長篇器樂以吉他音牆與鼓的層層堆疊推進，氛圍憂鬱而寬闊",
+      "discovered_at": "2026-12-17T21:28:54+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "86b9d96e-fc4b-5932-9ea5-a832f42d0b1f",
+      "song_title": "Sweet Burning Melancholia",
+      "artist": "Silent Whale Becomes a Dream",
+      "album": null,
+      "version": null,
+      "genre": [
+        "後搖"
+      ],
+      "spotify_track_id": "5lFUknjqpJHg2LebGDAA6p",
+      "spotify_url": "https://open.spotify.com/track/5lFUknjqpJHg2LebGDAA6p",
+      "threads_url": "https://www.threads.com/@chyyac/post/DeG9Q8fkvlh",
+      "recommendation": "鋼琴與弦樂式吉他延音交疊，情緒以緩慢 crescendo 堆高",
+      "discovered_at": "2026-12-17T21:28:57+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "9fe9985c-f12c-5f98-9c8f-9853f68ff15e",
+      "song_title": "Statice",
+      "artist": "MONO",
+      "album": null,
+      "version": null,
+      "genre": [
+        "後搖",
+        "器樂"
+      ],
+      "spotify_track_id": "6xCmsfuRRZj62Sx2VyKXkk",
+      "spotify_url": "https://open.spotify.com/track/6xCmsfuRRZj62Sx2VyKXkk",
+      "threads_url": "https://www.threads.com/@chyyac/post/DeG9Q8fkvlh",
+      "recommendation": "顫音吉他與管弦式編排交織，鼓組在高潮處把音牆推滿",
+      "discovered_at": "2026-12-17T21:29:00+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "9c8d7d51-4268-5fbb-827a-9c9589eb81a7",
+      "song_title": "Jingo",
+      "artist": "Candido",
+      "album": null,
+      "version": null,
+      "genre": [
+        "拉丁爵士",
+        "迪斯可打擊樂"
+      ],
+      "spotify_track_id": "1EB6pEVlESCXhbyURb5J1R",
+      "spotify_url": "https://open.spotify.com/track/1EB6pEVlESCXhbyURb5J1R",
+      "threads_url": "https://www.threads.com/@toco3desu/post/DgzdIo0j-gr",
+      "recommendation": "康加鼓主導的密集打擊 groove 配銅管與弦樂 riff，舞池感強",
+      "discovered_at": "2026-12-17T21:29:03+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "452e16f9-5e43-582f-8dbb-2526a09b3c90",
+      "song_title": "Boys Jump The Midnight",
+      "artist": "The Street Sliders",
+      "album": null,
+      "version": null,
+      "genre": [
+        "日本搖滾",
+        "藍調搖滾"
+      ],
+      "spotify_track_id": "3yLXnO1XfG5XwgOLBLhgDa",
+      "spotify_url": "https://open.spotify.com/track/3yLXnO1XfG5XwgOLBLhgDa",
+      "threads_url": "https://www.threads.com/@toco3desu/post/DgzdIo0j-gr",
+      "recommendation": "粗礪吉他 riff 與直進鼓點推動，唱腔帶街頭藍調的沙啞感",
+      "discovered_at": "2026-12-17T21:29:03+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "12481e2f-240d-5d25-b799-93c42da42db4",
+      "song_title": "Human Angel",
+      "artist": "June McDoom",
+      "album": null,
+      "version": null,
+      "genre": [
+        "獨立民謠",
+        "dream pop"
+      ],
+      "spotify_track_id": "61zz94XBPkkIpKTH29QsmO",
+      "spotify_url": "https://open.spotify.com/track/61zz94XBPkkIpKTH29QsmO",
+      "threads_url": null,
+      "recommendation": "依藝人既有風格：稀疏吉他與氣聲女嗓為主，節奏輕緩、留白多，帶 lo-fi 臥室錄音的親密感。",
+      "discovered_at": "2026-12-17T21:29:03+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "c541358f-3dea-50b5-9778-21a6182e5859",
+      "song_title": "sirens",
+      "artist": "mariin k.",
+      "album": null,
+      "version": null,
+      "genre": [
+        "dream pop",
+        "獨立"
+      ],
+      "spotify_track_id": "6lF2vUxBVacAiO5WiQjakM",
+      "spotify_url": "https://open.spotify.com/track/6lF2vUxBVacAiO5WiQjakM",
+      "threads_url": null,
+      "recommendation": "依社團脈絡與藝人風格推測：層疊合成器與迴響吉他墊底，女聲旋律漂浮其上，律動緩慢夢幻。",
+      "discovered_at": "2026-12-17T21:29:03+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "105b3ae0-c122-5880-b382-4cfaeb5d1219",
+      "song_title": "Sugar Stone",
+      "artist": "Vanishing Twin",
+      "album": null,
+      "version": null,
+      "genre": [
+        "實驗流行",
+        "迷幻"
+      ],
+      "spotify_track_id": "1gw0vNOJQefM1l0O8fmQzU",
+      "spotify_url": "https://open.spotify.com/track/1gw0vNOJQefM1l0O8fmQzU",
+      "threads_url": null,
+      "recommendation": "依藝人既有風格：跳躍的貝斯 groove 配電子節拍與迷幻合成器，女聲以唸唱式旋律在節奏上滑行。",
+      "discovered_at": "2026-12-17T21:29:03+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "c4c07d6d-0db5-5a43-8fb6-ac6f91329b37",
+      "song_title": "Dots",
+      "artist": "The Capsules",
+      "album": null,
+      "version": null,
+      "genre": [
+        "dream pop",
+        "shoegaze"
+      ],
+      "spotify_track_id": "6wqyepCsIcGtpa1KDotIVE",
+      "spotify_url": "https://open.spotify.com/track/6wqyepCsIcGtpa1KDotIVE",
+      "threads_url": null,
+      "recommendation": "依社團脈絡推測：失真吉他音牆與輕柔女聲交疊，鼓組節奏平穩，整體是朦朧的夢泡質地。",
+      "discovered_at": "2026-12-17T21:29:03+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "b5c70101-d572-51cc-84ac-a2b5acbfe8e5",
+      "song_title": "Still Sad",
+      "artist": "Lebanon Hanover",
+      "album": null,
+      "version": null,
+      "genre": [
+        "darkwave",
+        "後龐克"
+      ],
+      "spotify_track_id": "3X0YPYazmxvm1xTq4BB3Ae",
+      "spotify_url": "https://open.spotify.com/track/3X0YPYazmxvm1xTq4BB3Ae",
+      "threads_url": null,
+      "recommendation": "依藝人既有風格：冷峻的合成器低音線與鼓機節拍，女聲低沉疏離，旋律簡潔陰鬱。",
+      "discovered_at": "2026-12-17T21:29:04+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "a17e9a03-1708-5a86-a239-c2554ba735e0",
+      "song_title": "1953 Blue Boogie Children",
+      "artist": "Sonny & Linda Sharrock",
+      "album": null,
+      "version": null,
+      "genre": [
+        "自由爵士",
+        "爵士融合"
+      ],
+      "spotify_track_id": "5lKfUV64BzNuUReu15piNe",
+      "spotify_url": "https://open.spotify.com/track/5lKfUV64BzNuUReu15piNe",
+      "threads_url": null,
+      "recommendation": "Sonny Sharrock 的失真吉他即興與 Linda 的人聲嘶喊交鋒，鋼琴與鼓組鬆散推進，是自由爵士式的張力編曲。",
+      "discovered_at": "2026-12-17T21:29:04+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "501179a1-71fa-59bf-b900-1fa21065ad59",
+      "song_title": "Number One - 12\" Version",
+      "artist": "Patrice Rushen",
+      "album": null,
+      "version": "12\" Version",
+      "genre": [
+        "爵士放克",
+        "R&B"
+      ],
+      "spotify_track_id": "3vSgRQYNEUEjcFOGMiSTw3",
+      "spotify_url": "https://open.spotify.com/track/3vSgRQYNEUEjcFOGMiSTw3",
+      "threads_url": "https://www.threads.com/@jenniferhsieh_/post/DewfImwkti-",
+      "recommendation": "切分感強的吉他 riff 與 Rhodes 電鋼琴、銅管短句交錯，貝斯走 funk 律動，12 吋版把 groove 拉長讓樂器輪流呼吸。",
+      "discovered_at": "2026-12-18T09:07:12+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "121ea38b-257d-5427-b975-181b958a05e3",
+      "song_title": "Britpop",
+      "artist": "A. G. Cook",
+      "album": null,
+      "version": null,
+      "genre": [
+        "電子",
+        "hyperpop"
+      ],
+      "spotify_track_id": "6yYnmUYPdTM2ExnJpBKMOT",
+      "spotify_url": "https://open.spotify.com/track/6yYnmUYPdTM2ExnJpBKMOT",
+      "threads_url": "https://www.threads.com/@sparrrkleeeee/post/DZGy-mFlPFI",
+      "recommendation": "明亮的合成器琶音與失真吉他音牆疊在一起，鼓機節奏俐落，旋律帶英式吉他流行骨架卻用電子音色推到過曝。",
+      "discovered_at": "2026-12-18T09:07:15+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "330b5ffa-d7cc-5e2e-9e14-2507f9af1aa7",
+      "song_title": "Veridis Quo",
+      "artist": "Daft Punk",
+      "album": null,
+      "version": null,
+      "genre": [
+        "電子",
+        "French house"
+      ],
+      "spotify_track_id": "2LD2gT7gwAurzdQDQtILds",
+      "spotify_url": "https://open.spotify.com/track/2LD2gT7gwAurzdQDQtILds",
+      "threads_url": "https://www.threads.com/@sparrrkleeeee/post/DZGy-mFlPFI",
+      "recommendation": "類比合成器琶音緩慢堆疊、和聲一層層展開，前段幾乎沒有鼓點，靠音色濾波的明暗變化推進情緒。",
+      "discovered_at": "2026-12-18T09:07:15+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "5b9e0ded-5ff2-5cb7-8fad-bbb4d0370aeb",
+      "song_title": "密友",
+      "artist": "極美樂團 GIMAG",
+      "album": null,
+      "version": null,
+      "genre": [
+        "獨立搖滾",
+        "粵語獨立"
+      ],
+      "spotify_track_id": "6llrusaOQXAjPLMJhZvfA1",
+      "spotify_url": "https://open.spotify.com/track/6llrusaOQXAjPLMJhZvfA1",
+      "threads_url": "https://www.threads.com/@miffy__0121/post/Dg5VU7soDRr",
+      "recommendation": "香港獨立樂團的吉他編制取向，旋律線條直接、編曲不堆疊主流流行的大編制，聽感依樂團既有獨立定位描述。",
+      "discovered_at": "2026-12-18T09:07:15+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "9ab77a2e-1a81-5897-bac4-241569d6dd0a",
+      "song_title": "ミルクティー",
+      "artist": "UA",
+      "album": null,
+      "version": null,
+      "genre": [
+        "日本另類",
+        "爵士流行"
+      ],
+      "spotify_track_id": "4o4xAjSmU8mpyX0tyVujUU",
+      "spotify_url": "https://open.spotify.com/track/4o4xAjSmU8mpyX0tyVujUU",
+      "threads_url": "https://www.threads.com/@rita_drink2/post/DakltKWGq5u",
+      "recommendation": "慵懶的爵士和聲配木吉他與柔軟唱腔，節奏不催促，像深夜慢慢喝一杯奶茶的鬆弛 groove。",
+      "discovered_at": "2026-12-18T09:07:15+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "d790486e-c666-5c05-abe5-54da05ff4173",
+      "song_title": "Jumpman Jordan",
+      "artist": "Terry Hunndo",
+      "album": null,
+      "version": null,
+      "genre": [
+        "地下嘻哈"
+      ],
+      "spotify_track_id": "5ZE9CFnLryD1oNA5DNP0Ux",
+      "spotify_url": "https://open.spotify.com/track/5ZE9CFnLryD1oNA5DNP0Ux",
+      "threads_url": null,
+      "recommendation": "trap 鼓組與重複的 hook 句型主導，flow 直接、編曲留白多，是獨立饒舌常見的低成本高能量做法。",
+      "discovered_at": "2026-12-18T09:07:15+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "faa993b3-d280-5156-b9d6-e4789f26eb42",
+      "song_title": "Vanishing Waves",
+      "artist": "maya ongaku",
+      "album": null,
+      "version": null,
+      "genre": [
+        "環境電子",
+        "器樂"
+      ],
+      "spotify_track_id": "5KjbGyboSox240X3orzQJy",
+      "spotify_url": "https://open.spotify.com/track/5KjbGyboSox240X3orzQJy",
+      "threads_url": "https://www.threads.com/@kannippy/post/DhFvlwjH_PC",
+      "recommendation": "分享者以「電子音樂冥想」形容這組作品；依其既有風格是緩慢鋪展的合成器音層與迴聲感器樂，節奏感弱、重氛圍沉浸。",
+      "discovered_at": "2026-12-18T21:05:57+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "81baea84-cb4c-5a74-9760-a60309dda5de",
+      "song_title": "Electric Indigo",
+      "artist": "The Paper Kites",
+      "album": null,
+      "version": null,
+      "genre": [
+        "獨立民謠",
+        "dream pop"
+      ],
+      "spotify_track_id": "4MYUnIBcd3NsQbPJm6RGRZ",
+      "spotify_url": "https://open.spotify.com/track/4MYUnIBcd3NsQbPJm6RGRZ",
+      "threads_url": "https://www.threads.com/@umbrella_beats05410/post/DJO8drSJ7Pf",
+      "recommendation": "以指彈吉他與柔和和聲為骨架的獨立民謠，編曲留白多、鼓組輕，聽感接近 dream pop 的漂浮感。",
+      "discovered_at": "2026-12-18T21:05:57+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "be1097ca-d144-5e82-9aa0-4f71bc3256c0",
+      "song_title": "I know I'm (feat. Andr)",
+      "artist": "Everydaze",
+      "album": null,
+      "version": null,
+      "genre": [
+        "獨立流行",
+        "dream pop"
+      ],
+      "spotify_track_id": "1BmAq4prXXCtM9LHk5Hv6Q",
+      "spotify_url": "https://open.spotify.com/track/1BmAq4prXXCtM9LHk5Hv6Q",
+      "threads_url": "https://www.threads.com/@umbrella_beats05410/post/DJO8drSJ7Pf",
+      "recommendation": "全英文演唱的台灣獨立歌手作品，依推薦脈絡屬 dream pop 取向：柔軟人聲疊在帶迴響的吉他與合成器音牆上。",
+      "discovered_at": "2026-12-18T21:05:57+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "f026b4e8-8f5f-5138-807e-be507f6ebbf0",
+      "song_title": "How Deep Is The Ocean?",
+      "artist": "Bill Evans Trio",
+      "album": null,
+      "version": null,
+      "genre": [
+        "爵士鋼琴三重奏"
+      ],
+      "spotify_track_id": "0DWh4KE2jtivTLmlI4NtSN",
+      "spotify_url": "https://open.spotify.com/track/0DWh4KE2jtivTLmlI4NtSN",
+      "threads_url": null,
+      "recommendation": "鋼琴主導的爵士標準曲三重奏，低音提琴與鼓以輕盈 swing 支撐，Bill Evans 的和聲 voicing 帶印象派色彩。",
+      "discovered_at": "2026-12-18T21:05:57+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "f17d6ed6-9c02-53cd-8733-b0b7b51abaa9",
+      "song_title": "Strange Undertone",
+      "artist": "Krakadum",
+      "album": null,
+      "version": null,
+      "genre": [
+        "ambient",
+        "drone"
+      ],
+      "spotify_track_id": "37JWpA8d69ojRLOlAE4Gvu",
+      "spotify_url": "https://open.spotify.com/track/37JWpA8d69ojRLOlAE4Gvu",
+      "threads_url": null,
+      "recommendation": "長達約 12 分鐘的 ambient 作品，以低頻 drone 與緩慢變化的音色層為主，幾乎沒有節拍推進。",
+      "discovered_at": "2026-12-18T21:06:00+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "79c1e8cb-b57f-5971-9c13-f4fb791d843f",
+      "song_title": "Calling the Water's Memory",
+      "artist": "Sydän Laulaa, Ananda Jaigeet",
+      "album": null,
+      "version": null,
+      "genre": [
+        "ambient",
+        "療癒器樂"
+      ],
+      "spotify_track_id": "1b1TKRsZHWUim8FI1Zqs3q",
+      "spotify_url": "https://open.spotify.com/track/1b1TKRsZHWUim8FI1Zqs3q",
+      "threads_url": null,
+      "recommendation": "依貼文描述由手碟、水晶豎琴與空靈人聲組成，敲擊音色圓潤、節奏緩慢，屬冥想取向的 ambient。",
+      "discovered_at": "2026-12-18T21:06:00+08:00",
+      "status": "pending",
+      "is_test": false
     }
   ]
 }
