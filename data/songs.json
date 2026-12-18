@@ -32,6 +32,21 @@
       "discovered_at": "2026-12-18T00:00:00Z",
       "status": "test",
       "is_test": true
+    },
+    {
+      "id": "test-muse-write-check-20261218",
+      "song_title": "[TEST] Muse Write Check",
+      "artist": "[TEST] Fictional Trio",
+      "album": null,
+      "version": null,
+      "genre": [],
+      "spotify_track_id": null,
+      "spotify_url": null,
+      "threads_url": null,
+      "recommendation": "虛構測試資料，僅供 Muse GitHub 寫入驗證。",
+      "discovered_at": "2026-12-18T21:14:03+08:00",
+      "status": "test",
+      "is_test": true
     }
   ]
 }
