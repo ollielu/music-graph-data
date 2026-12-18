@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "songs": [
+    {
+      "id": "test-harbor-studio",
+      "song_title": "[TEST] Harbor Light",
+      "artist": "[TEST] Fictional Trio",
+      "album": null,
+      "version": "Studio",
+      "genre": [
+        "Jazz Fusion"
+      ],
+      "spotify_track_id": null,
+      "spotify_url": null,
+      "threads_url": null,
+      "recommendation": "虛構測試資料，僅供版本辨識及顯示測試。",
+      "discovered_at": "2026-12-18T00:00:00Z",
+      "status": "test",
+      "is_test": true
+    },
+    {
+      "id": "test-harbor-live",
+      "song_title": "[TEST] Harbor Light",
+      "artist": "[TEST] Fictional Trio",
+      "album": null,
+      "version": "Live",
+      "genre": [],
+      "spotify_track_id": null,
+      "spotify_url": null,
+      "threads_url": null,
+      "recommendation": "虛構測試資料，僅供版本辨識及顯示測試。",
+      "discovered_at": "2026-12-18T00:00:00Z",
+      "status": "test",
+      "is_test": true
+    }
+  ]
+}
