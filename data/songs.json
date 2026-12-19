@@ -2196,6 +2196,126 @@
       "discovered_at": "2026-12-18T21:06:00+08:00",
       "status": "pending",
       "is_test": false
+    },
+    {
+      "id": "86da0118-6aee-5390-becc-62a0275897de",
+      "song_title": "Moonlight",
+      "artist": "92914",
+      "album": null,
+      "version": null,
+      "genre": [
+        "韓國獨立",
+        "dream folk"
+      ],
+      "spotify_track_id": "3ofgmnuhbVux81Y5TdrHTo",
+      "spotify_url": "https://open.spotify.com/track/3ofgmnuhbVux81Y5TdrHTo",
+      "threads_url": "https://www.threads.com/@berserker1420/post/Dg2bV0JCu_9",
+      "recommendation": "韓國獨立雙人組的慢板作品，木吉他與輕柔男聲和聲為主，節奏像搖籃一樣緩慢搖曳，整體是夢境般的民謠氛圍。",
+      "discovered_at": "2026-12-19T09:07:23+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "3c47ef7d-a38f-5888-8a89-50995ba546c1",
+      "song_title": "November Rain",
+      "artist": "JANNABI",
+      "album": null,
+      "version": null,
+      "genre": [
+        "韓國獨立搖滾"
+      ],
+      "spotify_track_id": "14Np50ZA2kLzYwtJezBFqJ",
+      "spotify_url": "https://open.spotify.com/track/14Np50ZA2kLzYwtJezBFqJ",
+      "threads_url": "https://www.threads.com/@playlist_diver/post/DeHK3vSD7-4",
+      "recommendation": "韓國獨立樂團 JANNABI 的復古取向搖滾，鋼琴與吉他鋪陳懷舊旋律，主唱帶沙啞的唱腔把情緒推向副歌的合唱感。",
+      "discovered_at": "2026-12-19T09:07:25+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "4aaea62f-694a-5eff-935b-2a0451adc225",
+      "song_title": "Mayonaka no Door~stay with me",
+      "artist": "Miki Matsubara",
+      "album": null,
+      "version": null,
+      "genre": [
+        "city pop"
+      ],
+      "spotify_track_id": "4J2oDU9oacz7lJ7H8A8P8v",
+      "spotify_url": "https://open.spotify.com/track/4J2oDU9oacz7lJ7H8A8P8v",
+      "threads_url": "https://www.threads.com/@superpoweryumi/post/DhHFrtTjkMX",
+      "recommendation": "1979 年 city pop 代表作，彈跳的 funk 貝斯線、銅管與弦樂加上 disco 律動，松原みき明亮的唱腔在都會夜色感的編曲上滑行。",
+      "discovered_at": "2026-12-19T09:07:28+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "a7c03038-b489-5aaf-873b-7208fb7d8e8f",
+      "song_title": "Wild Side Ride",
+      "artist": "Westshore",
+      "album": null,
+      "version": null,
+      "genre": [
+        "獨立音樂"
+      ],
+      "spotify_track_id": "4xJckRyq2ldwR2B4Hm2ZH8",
+      "spotify_url": "https://open.spotify.com/track/4xJckRyq2ldwR2B4Hm2ZH8",
+      "threads_url": null,
+      "recommendation": "貼文僅附 YouTube 連結、未描述編曲，依獨立音樂社團的分享脈絡先歸入寬分類獨立音樂，實際聽感以原曲為準。",
+      "discovered_at": "2026-12-19T09:07:28+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "470e6047-497e-5df6-8528-c95e5b1ef8a9",
+      "song_title": "Ghost Love Score",
+      "artist": "Nightwish",
+      "album": null,
+      "version": null,
+      "genre": [
+        "交響金屬"
+      ],
+      "spotify_track_id": "5dyQ8spGuggi5RBqhkUToy",
+      "spotify_url": "https://open.spotify.com/track/5dyQ8spGuggi5RBqhkUToy",
+      "threads_url": "https://www.threads.com/@hifi.ish/post/Dg4S2meEbnU",
+      "recommendation": "十分鐘的交響金屬史詩，管弦樂與合唱團鋪底、雙踏鼓推進，歌劇式女高音與樂團在段落間交替主導，戲劇張力層層堆疊。",
+      "discovered_at": "2026-12-19T09:07:28+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "1671a0ca-c2f9-57f5-b17d-d36f4690aced",
+      "song_title": "The Last Stand",
+      "artist": "Sabaton",
+      "album": null,
+      "version": null,
+      "genre": [
+        "力量金屬"
+      ],
+      "spotify_track_id": "0bUgTRe5st6TMbRCEjKezX",
+      "spotify_url": "https://open.spotify.com/track/0bUgTRe5st6TMbRCEjKezX",
+      "threads_url": "https://www.threads.com/@hifi.ish/post/Dg4S2meEbnU",
+      "recommendation": "瑞典力量金屬樂團的招牌式編曲：高速雙踏鼓、齊唱式副歌與厚重吉他 riff，歌詞以歷史戰役為題、氣勢如行軍。",
+      "discovered_at": "2026-12-19T09:07:28+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "c7a84721-262b-5d46-ad21-44474329bad1",
+      "song_title": "活著的副作用",
+      "artist": "LAWA",
+      "album": null,
+      "version": null,
+      "genre": [
+        "華語獨立唱作"
+      ],
+      "spotify_track_id": "70fac5B3c0iPugdzFRT0AD",
+      "spotify_url": "https://open.spotify.com/track/70fac5B3c0iPugdzFRT0AD",
+      "threads_url": "https://www.threads.com/@hifi.ish/post/Dg4S2meEbnU",
+      "recommendation": "華語獨立唱作型作品，依分享者描述其 MV 為一鏡到底的即興表演，聽感重心在人聲表現與情緒推進而非複雜編曲。",
+      "discovered_at": "2026-12-19T09:07:28+08:00",
+      "status": "pending",
+      "is_test": false
     }
   ]
 }
