@@ -2316,6 +2316,132 @@
       "discovered_at": "2026-12-19T09:07:28+08:00",
       "status": "pending",
       "is_test": false
+    },
+    {
+      "id": "2f684e14-c6f9-5952-8db3-a9fcc04e8b23",
+      "song_title": "「僕は...」",
+      "artist": "Atarayo",
+      "album": null,
+      "version": null,
+      "genre": [
+        "獨立流行",
+        "動畫主題曲"
+      ],
+      "spotify_track_id": "5uJOkhUYFa6kkDrlEmZk3D",
+      "spotify_url": "https://open.spotify.com/track/5uJOkhUYFa6kkDrlEmZk3D",
+      "threads_url": "https://www.threads.com/@sagittarius.xx12xx/post/DhIX-UJCEGj",
+      "recommendation": "鋼琴與吉他編制的抒情慢歌，女聲唱腔細膩克制，副歌以弦樂與鼓組緩緩推高情緒。",
+      "discovered_at": "2026-12-19T21:04:24+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "0d182310-e876-59a9-ba3c-7a86e1e0b52e",
+      "song_title": "As Falls Wichita, So Falls Wichita Falls",
+      "artist": "Pat Metheny, Lyle Mays",
+      "album": null,
+      "version": null,
+      "genre": [
+        "爵士融合",
+        "ECM"
+      ],
+      "spotify_track_id": "12G2g8Z326EE2NFtIC1Kn6",
+      "spotify_url": "https://open.spotify.com/track/12G2g8Z326EE2NFtIC1Kn6",
+      "threads_url": null,
+      "recommendation": "近二十分鐘的長篇器樂，Metheny 的吉他與 Mays 的合成器音牆交織，節奏組以寬鬆 groove 托著緩慢展開的旋律。",
+      "discovered_at": "2026-12-19T21:04:27+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "8562a137-22bb-5ddf-a03d-10441bdb5eb0",
+      "song_title": "Mama",
+      "artist": "KINGDOMDK",
+      "album": null,
+      "version": null,
+      "genre": [
+        "darkwave",
+        "synth-pop"
+      ],
+      "spotify_track_id": "5awTEKw9r5A9rWvsOldguU",
+      "spotify_url": "https://open.spotify.com/track/5awTEKw9r5A9rWvsOldguU",
+      "threads_url": null,
+      "recommendation": "分享者自述適合 Depeche Mode、Interpol 樂迷；依其定位是合成器主導、帶冷峻吉他線條的暗潮流行。",
+      "discovered_at": "2026-12-19T21:04:30+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "a9de8194-c474-5df2-b11e-eeeb4dd68770",
+      "song_title": "Kings Without A Crown",
+      "artist": "NIGHTRUN, LAU",
+      "album": null,
+      "version": null,
+      "genre": [
+        "synthwave",
+        "電子"
+      ],
+      "spotify_track_id": "0cW5mMj2KNpzwcun1cqiPQ",
+      "spotify_url": "https://open.spotify.com/track/0cW5mMj2KNpzwcun1cqiPQ",
+      "threads_url": null,
+      "recommendation": "復古合成器琶音與電子鼓 groove 為底，首次加入人聲，帶電影感的懷舊氛圍。",
+      "discovered_at": "2026-12-19T21:04:30+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "11e54927-538f-54f7-9117-91502d103574",
+      "song_title": "三分之一搖籃曲",
+      "artist": "甜梅號",
+      "album": null,
+      "version": null,
+      "genre": [
+        "後搖滾",
+        "器樂"
+      ],
+      "spotify_track_id": "7Eqxyx82cVLUI0s5qKT9cq",
+      "spotify_url": "https://open.spotify.com/track/7Eqxyx82cVLUI0s5qKT9cq",
+      "threads_url": "https://www.threads.com/@phybobilee/post/DDI8gLHS_1j",
+      "recommendation": "台灣後搖代表作之一，吉他延音與鼓組層層堆疊，長篇幅中以動態起伏取代主唱敘事。",
+      "discovered_at": "2026-12-19T21:04:33+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "d65dd9f4-b753-5e5a-b990-a7206b350f4d",
+      "song_title": "時雨",
+      "artist": "聲子蟲 Bugs of Phonon",
+      "album": null,
+      "version": null,
+      "genre": [
+        "後搖滾",
+        "器樂"
+      ],
+      "spotify_track_id": "6cMtjVn0RzfmI0bVMGLPzl",
+      "spotify_url": "https://open.spotify.com/track/6cMtjVn0RzfmI0bVMGLPzl",
+      "threads_url": "https://www.threads.com/@phybobilee/post/DDI8gLHS_1j",
+      "recommendation": "十四分鐘長的器樂後搖，吉他音牆與鼓的推進緩慢累積張力，呼應曲名如雨勢漸強。",
+      "discovered_at": "2026-12-19T21:04:33+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "9dc3b45a-fee9-5b8d-a561-2094154627cc",
+      "song_title": "五月的雨",
+      "artist": "Posh Inverse",
+      "album": null,
+      "version": null,
+      "genre": [
+        "後搖滾",
+        "獨立器樂"
+      ],
+      "spotify_track_id": "5kFx1XA29Pcp47hhAFn0z8",
+      "spotify_url": "https://open.spotify.com/track/5kFx1XA29Pcp47hhAFn0z8",
+      "threads_url": "https://www.threads.com/@phybobilee/post/DDI8gLHS_1j",
+      "recommendation": "台灣後搖樂團的器樂作品，吉他旋律線在鼓與貝斯的穩定推進上延展，氛圍偏抒情。",
+      "discovered_at": "2026-12-19T21:04:33+08:00",
+      "status": "pending",
+      "is_test": false
     }
   ]
 }
