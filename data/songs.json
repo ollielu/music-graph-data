@@ -2442,6 +2442,96 @@
       "discovered_at": "2026-12-19T21:04:33+08:00",
       "status": "pending",
       "is_test": false
+    },
+    {
+      "id": "45f7e13a-eec2-5b64-a3a7-22d56ef00ee3",
+      "song_title": "Canned Heat",
+      "artist": "Jamiroquai",
+      "album": null,
+      "version": null,
+      "genre": [
+        "放克",
+        "酸爵士"
+      ],
+      "spotify_track_id": "47oS7xB31QQUyPCgHpM3VZ",
+      "spotify_url": "https://open.spotify.com/track/47oS7xB31QQUyPCgHpM3VZ",
+      "threads_url": "https://www.threads.com/@maggiem247/post/DhI-kBIEstn",
+      "recommendation": "切分吉他與圓潤貝斯線撐起 disco-funk groove，弦樂與銅管點綴，Jay Kay 的假音唱腔帶靈魂樂滑音。",
+      "discovered_at": "2026-12-20T09:03:37+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "0496717d-c338-5618-9658-e321f51b9ca6",
+      "song_title": "千呎之下",
+      "artist": "EVENFALL",
+      "album": null,
+      "version": null,
+      "genre": [
+        "金屬核",
+        "電子"
+      ],
+      "spotify_track_id": "3Stck1fVsM9qJb0ZQwv9JF",
+      "spotify_url": "https://open.spotify.com/track/3Stck1fVsM9qJb0ZQwv9JF",
+      "threads_url": "https://www.threads.com/@musicmaniactw/post/DhJqF3tCOIj",
+      "recommendation": "台灣重型樂團薄暮的單曲，依分享文所述融合 Metalcore 與電子、Ambient、Thall 元素，冷冽聲響設計配情緒層次鋪陳。",
+      "discovered_at": "2026-12-20T09:03:37+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "7921bca2-44a2-5680-919c-5d721d6e039f",
+      "song_title": "一事無成的勇氣",
+      "artist": "EVENFALL",
+      "album": null,
+      "version": null,
+      "genre": [
+        "金屬核",
+        "電子"
+      ],
+      "spotify_track_id": "4182if5OZXuE358sn60Tup",
+      "spotify_url": "https://open.spotify.com/track/4182if5OZXuE358sn60Tup",
+      "threads_url": "https://www.threads.com/@musicmaniactw/post/DhJqF3tCOIj",
+      "recommendation": "同為薄暮 2026 年單曲，依樂團既有風格為重型吉他與電子氛圍交疊、嘶吼與旋律唱腔對照的編曲。",
+      "discovered_at": "2026-12-20T09:03:37+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "e71ba9de-c8fa-541c-991c-2e99db8b1350",
+      "song_title": "Baïlèro for Clarinet and Guitar",
+      "artist": "Duo TiPet",
+      "album": null,
+      "version": null,
+      "genre": [
+        "古典",
+        "民謠改編"
+      ],
+      "spotify_track_id": "1DGGErbfVrFD7gBLJudevE",
+      "spotify_url": "https://open.spotify.com/track/1DGGErbfVrFD7gBLJudevE",
+      "threads_url": null,
+      "recommendation": "法國奧弗涅民歌的室內樂改編，單簧管吹奏牧羊人對唱般的長線旋律，古典吉他以分解和弦鋪底，音色溫潤空曠。",
+      "discovered_at": "2026-12-20T09:03:37+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "df6036ec-d73b-512b-b443-f467838a643d",
+      "song_title": "by my side (feat. bixby)",
+      "artist": "Joon",
+      "album": null,
+      "version": null,
+      "genre": [
+        "獨立 R&B",
+        "臥室流行"
+      ],
+      "spotify_track_id": "7AuzikDWc65vPZIpZM00CK",
+      "spotify_url": "https://open.spotify.com/track/7AuzikDWc65vPZIpZM00CK",
+      "threads_url": "https://www.threads.com/@hana719tw/post/DgpoY01EluA",
+      "recommendation": "鬆軟的 lo-fi 鼓組與溫暖合成器和弦墊底，Joon 以近距離、氣聲的唱腔唱旋律，帶韓裔獨立音樂人的臥室製作質感。",
+      "discovered_at": "2026-12-20T09:03:40+08:00",
+      "status": "pending",
+      "is_test": false
     }
   ]
 }
