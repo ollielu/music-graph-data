@@ -2659,6 +2659,201 @@
       "discovered_at": "2026-12-20T21:03:55+08:00",
       "status": "pending",
       "is_test": false
+    },
+    {
+      "id": "e2c88e69-2521-5233-a7e2-a5472fb7baf6",
+      "song_title": "Walzer Für Niemand",
+      "artist": "Sophie Hunger",
+      "album": null,
+      "version": null,
+      "genre": [
+        "民謠爵士",
+        "華爾滋"
+      ],
+      "spotify_track_id": "0PfTEQpz3bKHf9EGjvWF5U",
+      "spotify_url": "https://open.spotify.com/track/0PfTEQpz3bKHf9EGjvWF5U",
+      "threads_url": "https://www.threads.com/@meowtandiary/post/DhLeopRE2Pg",
+      "recommendation": "緩慢流動的三拍華爾滋節奏配上民謠與爵士色彩，編曲克制，孤獨感裡帶一點浪漫。",
+      "discovered_at": "2026-12-21T09:03:48+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "2cbc1440-a71f-50a6-9ce8-969dfb7b5cb9",
+      "song_title": "Christmas List",
+      "artist": "Anson Seabra",
+      "album": null,
+      "version": null,
+      "genre": [
+        "獨立流行",
+        "創作歌手"
+      ],
+      "spotify_track_id": "3tIFJcxOORa8WkTZBrpxSn",
+      "spotify_url": "https://open.spotify.com/track/3tIFJcxOORa8WkTZBrpxSn",
+      "threads_url": "https://www.threads.com/@_7renil._/post/DhLYPlgGJSj",
+      "recommendation": "以鋼琴與柔和人聲為主的獨立流行抒情，聖誕題材但編曲保持親密的小品感。",
+      "discovered_at": "2026-12-21T09:03:48+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "3f115007-e989-5548-b4fb-14fb4fec1f2d",
+      "song_title": "Wuthering Heights",
+      "artist": "Kate Bush",
+      "album": null,
+      "version": null,
+      "genre": [
+        "Art Pop"
+      ],
+      "spotify_track_id": "5YSI1311X8t31PBjkBG4CZ",
+      "spotify_url": "https://open.spotify.com/track/5YSI1311X8t31PBjkBG4CZ",
+      "threads_url": "https://www.threads.com/@misiinmusic/post/Dg1ztkKkygU",
+      "recommendation": "高音域、戲劇化的唱腔配上鋼琴與弦樂推進，是 art pop 早期代表作的標誌性聽感。",
+      "discovered_at": "2026-12-21T09:03:48+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "2ae987ac-d3ce-5e87-b86f-2a3a680a3be2",
+      "song_title": "glass",
+      "artist": "Ochunism",
+      "album": null,
+      "version": null,
+      "genre": [
+        "獨立搖滾",
+        "日本獨立"
+      ],
+      "spotify_track_id": "45RLsAgml1xIlmvLls7KHy",
+      "spotify_url": "https://open.spotify.com/track/45RLsAgml1xIlmvLls7KHy",
+      "threads_url": "https://www.threads.com/@misiinmusic/post/Dg1ztkKkygU",
+      "recommendation": "日本獨立樂團的吉他搖滾編制，留言者特別提到這是他們最初創作的歌曲。",
+      "discovered_at": "2026-12-21T09:03:48+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "89182599-f7de-55a3-a8e1-0f19d389edab",
+      "song_title": "メーデーメーデー",
+      "artist": "Huwie Ishizaki",
+      "album": null,
+      "version": null,
+      "genre": [
+        "日本獨立搖滾",
+        "創作歌手"
+      ],
+      "spotify_track_id": "3xAlAiHkc7rMteVBcRM0vQ",
+      "spotify_url": "https://open.spotify.com/track/3xAlAiHkc7rMteVBcRM0vQ",
+      "threads_url": "https://www.threads.com/@misiinmusic/post/Dg1ztkKkygU",
+      "recommendation": "石崎ひゅーい的吉他搖滾創作，歌詞把日常通勤場景寫進旋律裡，唱腔直接而帶顆粒感。",
+      "discovered_at": "2026-12-21T09:03:48+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "da1b5db5-f700-531f-b662-4268928d90c3",
+      "song_title": "UNKNOWN ORCHESTRA",
+      "artist": "UVERworld",
+      "album": null,
+      "version": null,
+      "genre": [
+        "日本搖滾"
+      ],
+      "spotify_track_id": "3XBjbagw5upLuuRH8yrWGa",
+      "spotify_url": "https://open.spotify.com/track/3XBjbagw5upLuuRH8yrWGa",
+      "threads_url": "https://www.threads.com/@nakinaki_555/post/Dgo94gNEi1g",
+      "recommendation": "UVERworld 標誌性的高速搖滾編制，電子與管弦元素疊在樂團 groove 上，副歌爆發力強。",
+      "discovered_at": "2026-12-21T09:03:48+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "89d8f9f4-04dc-5b6d-848c-65e811ac6263",
+      "song_title": "欠你的聖誕歌",
+      "artist": "曾安典 Edi",
+      "album": null,
+      "version": null,
+      "genre": [
+        "獨立創作",
+        "華語獨立"
+      ],
+      "spotify_track_id": "3n5HHWrsgdzaqEuWi2FdL2",
+      "spotify_url": "https://open.spotify.com/track/3n5HHWrsgdzaqEuWi2FdL2",
+      "threads_url": "https://www.threads.com/@miffy__0121/post/Dg5VU7soDRr",
+      "recommendation": "華語獨立創作的聖誕抒情小品，以人聲與簡潔編曲營造冬夜氛圍。",
+      "discovered_at": "2026-12-21T09:03:48+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "8cea6268-99fa-59e3-88e4-f149d9f8ec37",
+      "song_title": "Christmas in a Black Car",
+      "artist": "Dorian Kade",
+      "album": null,
+      "version": null,
+      "genre": [
+        "R&B",
+        "深夜氛圍"
+      ],
+      "spotify_track_id": "1V1cvh7udqx5uJAF1cY7oY",
+      "spotify_url": "https://open.spotify.com/track/1V1cvh7udqx5uJAF1cY7oY",
+      "threads_url": "https://www.threads.com/@miffy__0121/post/Dg5VU7soDRr",
+      "recommendation": "分享者自述為聖誕深夜 R&B，慢速 groove 與夜間駕駛的氛圍感是主軸。",
+      "discovered_at": "2026-12-21T09:03:48+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "b8664af1-ae71-5f03-bbc7-0415f1173831",
+      "song_title": "輸給後來的人",
+      "artist": "玖陶",
+      "album": null,
+      "version": null,
+      "genre": [
+        "華語獨立",
+        "抒情搖滾"
+      ],
+      "spotify_track_id": "0oqFS4ApT8ODVlF4tJ5LO2",
+      "spotify_url": "https://open.spotify.com/track/0oqFS4ApT8ODVlF4tJ5LO2",
+      "threads_url": "https://www.threads.com/@miffy__0121/post/Dg5VU7soDRr",
+      "recommendation": "華語獨立創作的抒情取向作品，分享者附上串流與 MV 連結邀請聆聽。",
+      "discovered_at": "2026-12-21T09:03:48+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "3a166a5d-4464-57ad-9652-31dd3f0c2611",
+      "song_title": "Primavera Porteña",
+      "artist": "Color Tango",
+      "album": null,
+      "version": null,
+      "genre": [
+        "阿根廷探戈"
+      ],
+      "spotify_track_id": "6gpxjIUXVY3Dia44paPwG2",
+      "spotify_url": "https://open.spotify.com/track/6gpxjIUXVY3Dia44paPwG2",
+      "threads_url": "https://www.threads.com/@yanmei0412/post/DgjkjpVkpjT",
+      "recommendation": "Piazzolla 作品的探戈樂團詮釋，班多鈕與弦樂的切分節奏推動舞台探戈的張力。",
+      "discovered_at": "2026-12-21T09:03:48+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "c64ff767-08e1-503e-9283-f0850ae719b3",
+      "song_title": "The End Of All Known Things",
+      "artist": "Declaration Of Rebellion",
+      "album": null,
+      "version": null,
+      "genre": [
+        "Groove",
+        "Thrash Metal"
+      ],
+      "spotify_track_id": "7ASKar80cYVjDeFLzWhz6j",
+      "spotify_url": "https://open.spotify.com/track/7ASKar80cYVjDeFLzWhz6j",
+      "threads_url": null,
+      "recommendation": "主唱自述受 Trivium、Lamb Of God 等影響，groove 與 thrash 混血的金屬編制，riff 密度高。",
+      "discovered_at": "2026-12-21T09:03:49+08:00",
+      "status": "pending",
+      "is_test": false
     }
   ]
 }
