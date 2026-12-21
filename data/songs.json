@@ -2854,6 +2854,193 @@
       "discovered_at": "2026-12-21T09:03:49+08:00",
       "status": "pending",
       "is_test": false
+    },
+    {
+      "id": "600c65f3-219b-5dd0-96af-58acf942bb79",
+      "song_title": "夏天 '26",
+      "artist": "clea",
+      "album": null,
+      "version": null,
+      "genre": [
+        "華語獨立流行"
+      ],
+      "spotify_track_id": "70tBme4mAqmwhehddAFmY0",
+      "spotify_url": "https://open.spotify.com/track/70tBme4mAqmwhehddAFmY0",
+      "threads_url": "https://www.threads.com/@musicmaniactw/post/DhNiANViPMD",
+      "recommendation": "鋼琴、鼓與貝斯的簡潔編曲襯著清亮女聲，唱作人式的青春告別感，律動輕盈不煽情。",
+      "discovered_at": "2026-12-21T21:04:58+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "ca365207-a48a-5b84-b161-944896e26bad",
+      "song_title": "10:15 Saturday Night",
+      "artist": "The Cure",
+      "album": null,
+      "version": null,
+      "genre": [
+        "後龐克搖滾"
+      ],
+      "spotify_track_id": "2CdxmZfz23dIjK7iuxvvMO",
+      "spotify_url": "https://open.spotify.com/track/2CdxmZfz23dIjK7iuxvvMO",
+      "threads_url": "https://www.threads.com/@andyplaysvinyl/post/DhNfyQ4EUT2",
+      "recommendation": "滴水聲開場、稀疏貝斯線與乾澀吉他切分，Robert Smith 疏離唱腔是後龐克的典型冷感。",
+      "discovered_at": "2026-12-21T21:04:58+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "b553117e-ffcd-5f42-b46c-aab0d82a3e70",
+      "song_title": "Accuracy",
+      "artist": "The Cure",
+      "album": null,
+      "version": null,
+      "genre": [
+        "後龐克搖滾"
+      ],
+      "spotify_track_id": "2hqRpEdHuGlnTpJyfHZEAF",
+      "spotify_url": "https://open.spotify.com/track/2hqRpEdHuGlnTpJyfHZEAF",
+      "threads_url": "https://www.threads.com/@andyplaysvinyl/post/DhNfyQ4EUT2",
+      "recommendation": "短促的貝斯主導 groove 配上極簡吉他與唸白式唱腔，兩分多鐘收得乾淨俐落。",
+      "discovered_at": "2026-12-21T21:05:01+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "f1d84e13-c634-5d97-833e-0d8ddfcc8829",
+      "song_title": "Ghost Dance",
+      "artist": "LITE",
+      "album": null,
+      "version": null,
+      "genre": [
+        "數學搖滾"
+      ],
+      "spotify_track_id": "3RKvfeXRzfsz6bECuP2CgJ",
+      "spotify_url": "https://open.spotify.com/track/3RKvfeXRzfsz6bECuP2CgJ",
+      "threads_url": "https://www.threads.com/@game.ah87/post/DQBsKyfk2cm",
+      "recommendation": "雙吉他交錯的複雜拍號 riff 與緊密鼓組推進，器樂數學搖滾的精密律動。",
+      "discovered_at": "2026-12-21T21:05:04+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "855e58b3-1f0f-5d77-a102-916995f418a6",
+      "song_title": "All the Same",
+      "artist": "JYOCHO",
+      "album": null,
+      "version": null,
+      "genre": [
+        "數學搖滾"
+      ],
+      "spotify_track_id": "1Q74qFAWijrawZuMiOIHFi",
+      "spotify_url": "https://open.spotify.com/track/1Q74qFAWijrawZuMiOIHFi",
+      "threads_url": "https://www.threads.com/@game.ah87/post/DQBsKyfk2cm",
+      "recommendation": "清亮吉他 tapping 與變拍節奏組托著柔和女聲，前衛流行與數學搖滾的交界。",
+      "discovered_at": "2026-12-21T21:05:04+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "8ff91fbb-1347-5554-9ceb-16baf3cb01ff",
+      "song_title": "無能",
+      "artist": "Österreich",
+      "album": null,
+      "version": null,
+      "genre": [
+        "另類搖滾"
+      ],
+      "spotify_track_id": "7qHv2Q41uBorzTguYfbUOw",
+      "spotify_url": "https://open.spotify.com/track/7qHv2Q41uBorzTguYfbUOw",
+      "threads_url": "https://www.threads.com/@game.ah87/post/DQBsKyfk2cm",
+      "recommendation": "高橋國光主導的複雜吉他編織與情緒化唱腔，數學搖滾底子的日系另類搖滾。",
+      "discovered_at": "2026-12-21T21:05:04+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "afaa4482-f114-588e-bc3e-118e561295b9",
+      "song_title": "Can You Feel The Sunshine? - Instrumental",
+      "artist": "SEGA SOUND TEAM, Richard Jacques",
+      "album": null,
+      "version": "Instrumental",
+      "genre": [
+        "遊戲主題曲"
+      ],
+      "spotify_track_id": "2NT3K7ZqEzphW4fMC9cIbQ",
+      "spotify_url": "https://open.spotify.com/track/2NT3K7ZqEzphW4fMC9cIbQ",
+      "threads_url": null,
+      "recommendation": "90 年代歐陸舞曲式合成器與明亮鋼琴 riff 的器樂版，Sonic R 原聲帶的電子流行。",
+      "discovered_at": "2026-12-21T21:05:04+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "ccf165af-569e-5387-a4c9-42ffa3ceb0e3",
+      "song_title": "Super Sonic Racing - Instrumental",
+      "artist": "SEGA SOUND TEAM, Richard Jacques",
+      "album": null,
+      "version": "Instrumental",
+      "genre": [
+        "遊戲主題曲"
+      ],
+      "spotify_track_id": "4zLb2WU5afoQPqLO9lNa0M",
+      "spotify_url": "https://open.spotify.com/track/4zLb2WU5afoQPqLO9lNa0M",
+      "threads_url": null,
+      "recommendation": "高速四四拍電子舞曲編曲與合成器主旋律，賽車關卡的器樂主題曲。",
+      "discovered_at": "2026-12-21T21:05:07+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "00a098c3-ebb5-531f-bf82-b37e2bd5a8a0",
+      "song_title": "Untied",
+      "artist": "Tim Miller",
+      "album": null,
+      "version": null,
+      "genre": [
+        "爵士融合"
+      ],
+      "spotify_track_id": "6rc7fuM0KQCnpJMIiwUwpx",
+      "spotify_url": "https://open.spotify.com/track/6rc7fuM0KQCnpJMIiwUwpx",
+      "threads_url": null,
+      "recommendation": "吉他三重奏的現代爵士，流暢的 legato 樂句在融合律動上展開即興。",
+      "discovered_at": "2026-12-21T21:05:10+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "ad51e7cc-29cf-568e-b592-b39c1f2bdaaf",
+      "song_title": "Little Flower",
+      "artist": "David Sanborn",
+      "album": null,
+      "version": null,
+      "genre": [
+        "爵士融合"
+      ],
+      "spotify_track_id": "2aLfczo3GFt2Kv0LZQHBy7",
+      "spotify_url": "https://open.spotify.com/track/2aLfczo3GFt2Kv0LZQHBy7",
+      "threads_url": null,
+      "recommendation": "中音薩克斯的圓潤音色在 smooth jazz 律動上滑行，鍵盤與節奏組鋪底細膩。",
+      "discovered_at": "2026-12-21T21:05:13+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "0cca7189-3f37-5687-92e0-cba1a6b8e6ef",
+      "song_title": "Delia",
+      "artist": "David Sanborn",
+      "album": null,
+      "version": null,
+      "genre": [
+        "爵士融合"
+      ],
+      "spotify_track_id": "5kUnxjR2ZcDtnaE8xW6uXf",
+      "spotify_url": "https://open.spotify.com/track/5kUnxjR2ZcDtnaE8xW6uXf",
+      "threads_url": null,
+      "recommendation": "抒情的薩克斯主旋律配上融合編曲的電鋼琴與鼓刷感律動，夜色濃厚的 smooth jazz。",
+      "discovered_at": "2026-12-21T21:05:16+08:00",
+      "status": "pending",
+      "is_test": false
     }
   ]
 }
