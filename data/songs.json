@@ -3041,6 +3041,142 @@
       "discovered_at": "2026-12-21T21:05:16+08:00",
       "status": "pending",
       "is_test": false
+    },
+    {
+      "id": "638c49a5-1656-5a15-b900-30b9f5ead350",
+      "song_title": "Dreaming",
+      "artist": "Chymes",
+      "album": null,
+      "version": null,
+      "genre": [
+        "獨立電子流行"
+      ],
+      "spotify_track_id": "2xOvP4Rmxy9i2CoKtbLuxN",
+      "spotify_url": "https://open.spotify.com/track/2xOvP4Rmxy9i2CoKtbLuxN",
+      "threads_url": "https://www.threads.com/@meowtandiary/post/DhN9VdHH_Fg",
+      "recommendation": "空靈慵懶的女聲疊在細膩的電子節拍上，合成器鋪底朦朧，groove 輕盈，像墜入夢境的氛圍。",
+      "discovered_at": "2026-12-22T09:06:38+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "3bcf3ab1-2dca-513c-8537-20d256623490",
+      "song_title": "Diamonds And Rust",
+      "artist": "Joan Baez",
+      "album": null,
+      "version": null,
+      "genre": [
+        "民謠唱作"
+      ],
+      "spotify_track_id": "4O0sGJdqpHMaWz7KoVd7tb",
+      "spotify_url": "https://open.spotify.com/track/4O0sGJdqpHMaWz7KoVd7tb",
+      "threads_url": null,
+      "recommendation": "以民謠吉他與清亮高亢的女聲為核心，編曲克制，敘事感強，副歌情緒層層推高。",
+      "discovered_at": "2026-12-22T09:06:41+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "44581993-7095-5e9a-a369-aa6b63e3eebc",
+      "song_title": "Dopamina",
+      "artist": "Veintiuno",
+      "album": null,
+      "version": null,
+      "genre": [
+        "獨立搖滾"
+      ],
+      "spotify_track_id": "2OCpUm3GvQtKX57tpolcBO",
+      "spotify_url": "https://open.spotify.com/track/2OCpUm3GvQtKX57tpolcBO",
+      "threads_url": "https://www.threads.com/@toofattobeahipstertw/post/DhNzAO5GJRt",
+      "recommendation": "西班牙獨立樂團的青春搖滾路數，吉他與鼓組推進明快，主唱唱腔帶 indie pop 的旋律感。",
+      "discovered_at": "2026-12-22T09:06:44+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "33f455b7-be9c-50a0-8d5b-5c9a39758cad",
+      "song_title": "La vida moderna (feat. Love of Lesbian)",
+      "artist": "Veintiuno",
+      "album": null,
+      "version": null,
+      "genre": [
+        "獨立流行"
+      ],
+      "spotify_track_id": "0ThmUxropRzljqKcVym0ca",
+      "spotify_url": "https://open.spotify.com/track/0ThmUxropRzljqKcVym0ca",
+      "threads_url": "https://www.threads.com/@toofattobeahipstertw/post/DhNzAO5GJRt",
+      "recommendation": "新舊兩代西班牙獨立樂團合作，編曲以吉他流行搖滾為底，旋律開闊、和聲層次豐富。",
+      "discovered_at": "2026-12-22T09:06:47+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "bfe400f1-b92d-57d5-b30a-c8640e3e6d7c",
+      "song_title": "Good Love Die",
+      "artist": "Chance Peña",
+      "album": null,
+      "version": null,
+      "genre": [
+        "獨立民謠"
+      ],
+      "spotify_track_id": "7FM0t87KFy3ViLJW5yFxna",
+      "spotify_url": "https://open.spotify.com/track/7FM0t87KFy3ViLJW5yFxna",
+      "threads_url": "https://www.threads.com/@itsmeagaindon/post/Dg4pe6ek2Kg",
+      "recommendation": "以原聲吉他與沙啞真摯的男聲為主，編曲疏朗，帶唱作人的親密敘事感。",
+      "discovered_at": "2026-12-22T09:06:49+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "87137cc6-6654-5416-a8ae-491b8fc32f13",
+      "song_title": "Sugar Trap",
+      "artist": "Jae Stephens",
+      "album": null,
+      "version": null,
+      "genre": [
+        "另類R&B"
+      ],
+      "spotify_track_id": "3RZ6Fnxs6XdyOZcpJA4bGr",
+      "spotify_url": "https://open.spotify.com/track/3RZ6Fnxs6XdyOZcpJA4bGr",
+      "threads_url": "https://www.threads.com/@ciarashine9/post/DgiO3-riKul",
+      "recommendation": "低頻貝斯與 trap 式鼓點托著絲滑的 R&B 唱腔，groove 慵懶但有黏性。",
+      "discovered_at": "2026-12-22T09:06:49+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "edf27610-6c26-5b68-bee4-0eabefc09dbb",
+      "song_title": "The Groove Line",
+      "artist": "Heatwave",
+      "album": null,
+      "version": null,
+      "genre": [
+        "迪斯可放克"
+      ],
+      "spotify_track_id": "3ptTr5IwiVaLcRDqfIypMs",
+      "spotify_url": "https://open.spotify.com/track/3ptTr5IwiVaLcRDqfIypMs",
+      "threads_url": "https://www.threads.com/@ciarashine9/post/DgiO3-riKul",
+      "recommendation": "切分吉他、銅管與四四拍迪斯可鼓組交織，貝斯線條彈跳，是經典的放克 groove。",
+      "discovered_at": "2026-12-22T09:06:49+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "5f46ea7f-533f-51bd-b244-4f542b40e3f6",
+      "song_title": "The Makings of You",
+      "artist": "Curtis Mayfield",
+      "album": null,
+      "version": null,
+      "genre": [
+        "靈魂樂"
+      ],
+      "spotify_track_id": "1Mq4vRRox3bcruJA75M4D9",
+      "spotify_url": "https://open.spotify.com/track/1Mq4vRRox3bcruJA75M4D9",
+      "threads_url": "https://www.threads.com/@ciarashine9/post/DgiO3-riKul",
+      "recommendation": "柔和的弦樂與電鋼琴鋪底，Curtis Mayfield 的假音輕柔漂浮，節奏組克制而溫暖。",
+      "discovered_at": "2026-12-22T09:06:49+08:00",
+      "status": "pending",
+      "is_test": false
     }
   ]
 }
