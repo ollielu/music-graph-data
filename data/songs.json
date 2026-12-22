@@ -3177,6 +3177,145 @@
       "discovered_at": "2026-12-22T09:06:49+08:00",
       "status": "pending",
       "is_test": false
+    },
+    {
+      "id": "619def37-8a7e-5c47-bd0e-8e8dc828d061",
+      "song_title": "冬のないカレンダー",
+      "artist": "岡崎律子",
+      "album": null,
+      "version": null,
+      "genre": [
+        "動畫主題曲"
+      ],
+      "spotify_track_id": "3vaEBhj0ZJMuoaKOzEO43l",
+      "spotify_url": "https://open.spotify.com/track/3vaEBhj0ZJMuoaKOzEO43l",
+      "threads_url": "https://www.threads.com/@inaba3468/post/DhQGCdbDWA-",
+      "recommendation": "鋼琴與弦樂鋪底的抒情編曲，岡崎律子柔和的唱腔把旋律唱得像冬日裡的獨白，是典型的動畫片尾曲氣質。",
+      "discovered_at": "2026-12-22T21:03:18+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "98525b2b-ed38-58a8-af7c-b78ca80433e7",
+      "song_title": "4:00A.M.",
+      "artist": "Hormone Boys",
+      "album": null,
+      "version": null,
+      "genre": [
+        "獨立搖滾"
+      ],
+      "spotify_track_id": "3Lb8yEZD7pVHnwuQ9bznx5",
+      "spotify_url": "https://open.spotify.com/track/3Lb8yEZD7pVHnwuQ9bznx5",
+      "threads_url": "https://www.threads.com/@playthenote/post/DdvUXYtn2gA",
+      "recommendation": "近八分鐘的長篇獨立搖滾，吉他層層堆疊、鼓點逐步推進，凌晨四點的疲憊感靠編曲的張力慢慢累積。",
+      "discovered_at": "2026-12-22T21:03:20+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "efe3c37b-1103-50cd-ae30-06731c26a6be",
+      "song_title": "我要你愛",
+      "artist": "Amazing Show",
+      "album": null,
+      "version": null,
+      "genre": [
+        "獨立搖滾"
+      ],
+      "spotify_track_id": "5mbBrgeytjOpDQ6qWsGO50",
+      "spotify_url": "https://open.spotify.com/track/5mbBrgeytjOpDQ6qWsGO50",
+      "threads_url": "https://www.threads.com/@playthenote/post/DdvUXYtn2gA",
+      "recommendation": "美秀集團標誌性的台式搖滾，funk 味的吉他切分配上合成器與直白的台語唱腔，groove 俏皮又洗腦。",
+      "discovered_at": "2026-12-22T21:03:20+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "0ea8ccf3-0619-5586-90cf-4d9f33a50253",
+      "song_title": "我喜歡你",
+      "artist": "芒果醬 Mango Jump",
+      "album": null,
+      "version": null,
+      "genre": [
+        "華語獨立流行"
+      ],
+      "spotify_track_id": "6FpUCVpLvO0QXwsovSfWEa",
+      "spotify_url": "https://open.spotify.com/track/6FpUCVpLvO0QXwsovSfWEa",
+      "threads_url": "https://www.threads.com/@playthenote/post/DdvUXYtn2gA",
+      "recommendation": "明亮的吉他流行編曲加上青春感的齊唱式副歌，是芒果醬把告白寫成夏日合唱的招牌路線。",
+      "discovered_at": "2026-12-22T21:03:20+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "baf02dd1-46cd-5eb7-bc73-3bfd4a7a34e2",
+      "song_title": "安九",
+      "artist": "老王樂隊",
+      "album": null,
+      "version": null,
+      "genre": [
+        "民謠搖滾"
+      ],
+      "spotify_track_id": "0wRgHtaLt0CbQMt78EBALr",
+      "spotify_url": "https://open.spotify.com/track/0wRgHtaLt0CbQMt78EBALr",
+      "threads_url": "https://www.threads.com/@playthenote/post/DdvUXYtn2gA",
+      "recommendation": "木吉他與大提琴交織的民謠搖滾敘事，主唱近乎獨白的唱法把安九的故事唱得克制而沉重。",
+      "discovered_at": "2026-12-22T21:03:20+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "d210b3ab-e9d1-5a50-be75-4fe875ec0b9d",
+      "song_title": "醉後喜歡我",
+      "artist": "icyball 冰球樂團",
+      "album": null,
+      "version": null,
+      "genre": [
+        "獨立流行",
+        "city pop"
+      ],
+      "spotify_track_id": "0OXINTkSPTozv82CWvDbTa",
+      "spotify_url": "https://open.spotify.com/track/0OXINTkSPTozv82CWvDbTa",
+      "threads_url": "https://www.threads.com/@playthenote/post/DdvUXYtn2gA",
+      "recommendation": "帶 city pop 與 funk 底色的獨立流行，滑順的貝斯線和慵懶唱腔把微醺的告白唱得輕鬆搖擺。",
+      "discovered_at": "2026-12-22T21:03:20+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "24aaaffa-94cb-56f1-a7a7-4ffadba7d46c",
+      "song_title": "Love Song",
+      "artist": "Tumelo Synth, Mtatos ZA",
+      "album": null,
+      "version": null,
+      "genre": [
+        "電子",
+        "deep house"
+      ],
+      "spotify_track_id": "078uCZGbm3LTQPPpVyuJGK",
+      "spotify_url": "https://open.spotify.com/track/078uCZGbm3LTQPPpVyuJGK",
+      "threads_url": null,
+      "recommendation": "南非 deep soulful house 路線，溫暖的和弦墊與四四拍底鼓推進，近六分鐘的長度靠 groove 緩緩展開。",
+      "discovered_at": "2026-12-22T21:03:20+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "595ab3f2-f4d9-596d-a124-d61ea26b7147",
+      "song_title": "AGAIN AND AGAIN",
+      "artist": "InQfive, Zirto 68",
+      "album": null,
+      "version": null,
+      "genre": [
+        "電子",
+        "soulful house"
+      ],
+      "spotify_track_id": "0GYWqlxNuqOKSzskJWS7KK",
+      "spotify_url": "https://open.spotify.com/track/0GYWqlxNuqOKSzskJWS7KK",
+      "threads_url": null,
+      "recommendation": "soulful house 的人聲取樣與深沉貝斯線交錯，鼓組 groove 沉穩，是適合深夜連續播放的俱樂部曲目。",
+      "discovered_at": "2026-12-22T21:03:23+08:00",
+      "status": "pending",
+      "is_test": false
     }
   ]
 }
