@@ -3316,6 +3316,146 @@
       "discovered_at": "2026-12-22T21:03:23+08:00",
       "status": "pending",
       "is_test": false
+    },
+    {
+      "id": "940b7510-1086-5629-bc42-f4ee724e4089",
+      "song_title": "We Belong Together",
+      "artist": "Rickie Lee Jones",
+      "album": null,
+      "version": null,
+      "genre": [
+        "爵士融合"
+      ],
+      "spotify_track_id": "3MKSJZnui9nXZoClgpJT2t",
+      "spotify_url": "https://open.spotify.com/track/3MKSJZnui9nXZoClgpJT2t",
+      "threads_url": "https://www.threads.com/@fredtiredsleep/post/DhQZH4Pk-ZF",
+      "recommendation": "鋼琴主導配上弦樂與管樂鋪陳，爵士和聲下是帶 R&B 律動的敘事式唱腔，屬專輯開場的抒情長曲。",
+      "discovered_at": "2026-12-23T09:04:44+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "b7d476fc-33ee-547f-8609-6bfd8ca7de70",
+      "song_title": "Skeletons",
+      "artist": "Rickie Lee Jones",
+      "album": null,
+      "version": null,
+      "genre": [
+        "爵士融合"
+      ],
+      "spotify_track_id": "2WaMaiKMdKWs5BNHszkIAB",
+      "spotify_url": "https://open.spotify.com/track/2WaMaiKMdKWs5BNHszkIAB",
+      "threads_url": "https://www.threads.com/@fredtiredsleep/post/DhQZH4Pk-ZF",
+      "recommendation": "稀疏鋼琴與低調節奏組托著近乎低語的唱腔，編曲克制陰鬱，是專輯中敘事性強的慢板曲目。",
+      "discovered_at": "2026-12-23T09:04:47+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "89970d31-0cdf-5717-95a3-c772688e9fc2",
+      "song_title": "The Waves",
+      "artist": "No Wake Area",
+      "album": null,
+      "version": null,
+      "genre": [
+        "獨立搖滾",
+        "shoegaze"
+      ],
+      "spotify_track_id": "5lV5RaYuk5uxVk2uaMvLMw",
+      "spotify_url": "https://open.spotify.com/track/5lV5RaYuk5uxVk2uaMvLMw",
+      "threads_url": null,
+      "recommendation": "依歌單脈絡為 shoegaze／dream-pop 新作，預期是層疊吉他音牆與模糊人聲的獨立搖滾聽感。",
+      "discovered_at": "2026-12-23T09:04:49+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "b27ca314-7987-5458-9f48-0ddf296135c7",
+      "song_title": "Innocence Lost",
+      "artist": "Purple Pilgrims",
+      "album": null,
+      "version": null,
+      "genre": [
+        "夢幻流行"
+      ],
+      "spotify_track_id": "2lzR0r8Jt8flA79R5EPsiD",
+      "spotify_url": "https://open.spotify.com/track/2lzR0r8Jt8flA79R5EPsiD",
+      "threads_url": null,
+      "recommendation": "Purple Pilgrims 以合成器與空靈雙人聲堆疊的 dream pop 為主，旋律漂浮、節奏輕緩。",
+      "discovered_at": "2026-12-23T09:04:49+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "a92333e3-d872-58e4-ad0b-bd7c0e336ae1",
+      "song_title": "Mileage",
+      "artist": "Forbidden Colours",
+      "album": null,
+      "version": null,
+      "genre": [
+        "獨立搖滾",
+        "shoegaze"
+      ],
+      "spotify_track_id": "1PzwXmf6AVxSnKAJ2AZtRF",
+      "spotify_url": "https://open.spotify.com/track/1PzwXmf6AVxSnKAJ2AZtRF",
+      "threads_url": null,
+      "recommendation": "依歌單脈絡歸入 shoegaze／dream-pop 範圍，屬吉他噪音牆取向的獨立搖滾（藝人風格資訊有限，此為脈絡推論）。",
+      "discovered_at": "2026-12-23T09:04:49+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "28423874-d2bc-5f9a-9eae-9d86698856f7",
+      "song_title": "See Through Them",
+      "artist": "Hammock",
+      "album": null,
+      "version": null,
+      "genre": [
+        "後搖滾",
+        "氛圍"
+      ],
+      "spotify_track_id": "5Ot9rjpG0dAGkFPKB1sXeo",
+      "spotify_url": "https://open.spotify.com/track/5Ot9rjpG0dAGkFPKB1sXeo",
+      "threads_url": null,
+      "recommendation": "Hammock 標誌性的延音吉他與鋼琴氛圍層，緩慢推進、幾乎器樂化的後搖滾／ambient 聽感。",
+      "discovered_at": "2026-12-23T09:04:49+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "c6f04320-db3d-59d1-9aa4-db5b9034d174",
+      "song_title": "Under The Moon",
+      "artist": "Wings of Desire",
+      "album": null,
+      "version": null,
+      "genre": [
+        "獨立搖滾"
+      ],
+      "spotify_track_id": "4iSWKN15WCse8K5VF2aS62",
+      "spotify_url": "https://open.spotify.com/track/4iSWKN15WCse8K5VF2aS62",
+      "threads_url": null,
+      "recommendation": "Wings of Desire 為倫敦獨立搖滾／dream-pop 取向，吉他旋律線與明亮律動為主。",
+      "discovered_at": "2026-12-23T09:04:50+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "30660736-4fbc-58d6-a595-78e57581e750",
+      "song_title": "Inmortal",
+      "artist": "Vioflesh",
+      "album": null,
+      "version": null,
+      "genre": [
+        "電子",
+        "darkwave"
+      ],
+      "spotify_track_id": "1nugIeJGA1sNTGiYktPoxb",
+      "spotify_url": "https://open.spotify.com/track/1nugIeJGA1sNTGiYktPoxb",
+      "threads_url": null,
+      "recommendation": "Vioflesh 為合成器主導的 darkwave／synth-pop，冷色電子律動配低沉人聲。",
+      "discovered_at": "2026-12-23T09:04:50+08:00",
+      "status": "pending",
+      "is_test": false
     }
   ]
 }
