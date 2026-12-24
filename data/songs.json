@@ -3745,6 +3745,162 @@
       "discovered_at": "2026-12-24T09:03:30+08:00",
       "status": "pending",
       "is_test": false
+    },
+    {
+      "id": "1d535e78-a244-5f1f-9d18-1a8f1cd820a4",
+      "song_title": "Brixton Strut",
+      "artist": "Simon Jefferis, Natty Reeves",
+      "album": null,
+      "version": null,
+      "genre": [
+        "爵士融合"
+      ],
+      "spotify_track_id": "5HtA9OKhxm5lcLAR7WoCt3",
+      "spotify_url": "https://open.spotify.com/track/5HtA9OKhxm5lcLAR7WoCt3",
+      "threads_url": "https://www.threads.com/@fredee_hsu/post/DhM3CXdpAZA",
+      "recommendation": "英國新生代爵士結合 neo-soul，真實樂器編制即興律動，live band groove 是主體。",
+      "discovered_at": "2026-12-24T21:01:23+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "0a9f65e2-ff08-5060-8a36-d2dde17b4622",
+      "song_title": "i love me",
+      "artist": "Joy Rhodes",
+      "album": null,
+      "version": null,
+      "genre": [
+        "靈魂樂"
+      ],
+      "spotify_track_id": "5VypooR1YLXiqFl6tgd7Y5",
+      "spotify_url": "https://open.spotify.com/track/5VypooR1YLXiqFl6tgd7Y5",
+      "threads_url": "https://www.threads.com/@jc_jucheng/post/DhKplZnH8bc",
+      "recommendation": "低音存在感強，慵懶 soul 唱腔貼著慢速 groove，適合深夜耳機聆聽。",
+      "discovered_at": "2026-12-24T21:01:23+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "5887837f-ab31-57fb-a953-9eeda6988351",
+      "song_title": "Any Love of Any Kind feat. Bryce Dessner",
+      "artist": "Woodkid",
+      "album": null,
+      "version": null,
+      "genre": [
+        "電子",
+        "遊戲主題曲"
+      ],
+      "spotify_track_id": "2W3G0fWI8XS9uj4FcSb4hT",
+      "spotify_url": "https://open.spotify.com/track/2W3G0fWI8XS9uj4FcSb4hT",
+      "threads_url": "https://www.threads.com/@mistystoryteller/post/DhVQKx7DX2t",
+      "recommendation": "管弦與電子層疊的電影式編曲，人聲在寬廣音場中推進，配合送貨穿越原野的沉浸感。",
+      "discovered_at": "2026-12-24T21:01:23+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "d75cc915-129b-5ca0-b3b8-ff017b9db02c",
+      "song_title": "Maggot Brain",
+      "artist": "Funkadelic",
+      "album": null,
+      "version": null,
+      "genre": [
+        "放克搖滾"
+      ],
+      "spotify_track_id": "5WJU527RQNyMLuKecjsL8V",
+      "spotify_url": "https://open.spotify.com/track/5WJU527RQNyMLuKecjsL8V",
+      "threads_url": "https://www.threads.com/@k41_1ms4nd3/post/DhL42C1jBj9",
+      "recommendation": "長篇電吉他獨奏主導的 psychedelic funk，鼓與貝斯緩慢推進 groove，吉他哭腔貫穿全曲。",
+      "discovered_at": "2026-12-24T21:01:23+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "fe376dc6-ccb6-50f2-b925-ef2f958addcf",
+      "song_title": "I.V.",
+      "artist": "X JAPAN, YOSHIKI",
+      "album": null,
+      "version": null,
+      "genre": [
+        "金屬搖滾"
+      ],
+      "spotify_track_id": "1bGgiCE2E8RaP35iJEAkr0",
+      "spotify_url": "https://open.spotify.com/track/1bGgiCE2E8RaP35iJEAkr0",
+      "threads_url": "https://www.threads.com/@st9401144/post/DhVMHl7H1K3",
+      "recommendation": "沉重雙吉他 riff 與高速鼓組加上交響感編排，是電影主題曲式的金屬編制。",
+      "discovered_at": "2026-12-24T21:01:25+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "a70b5240-c219-510c-a783-d7a854166766",
+      "song_title": "うしなはれるるなづき",
+      "artist": "Marmalade butcher",
+      "album": null,
+      "version": null,
+      "genre": [
+        "數學搖滾"
+      ],
+      "spotify_track_id": "4a0KiSQzvZVITom6AV6ex2",
+      "spotify_url": "https://open.spotify.com/track/4a0KiSQzvZVITom6AV6ex2",
+      "threads_url": "https://www.threads.com/@tim_good_music/post/DeWteyegb_Y",
+      "recommendation": "破音吉他加大量電子元素的器樂編制，節奏切分密集、速度感強，受遊戲配樂影響。",
+      "discovered_at": "2026-12-24T21:01:25+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "5d69a411-d4a5-5067-a63a-200369ca8541",
+      "song_title": "Aray ko Salikaka",
+      "artist": "Usay Panan",
+      "album": null,
+      "version": null,
+      "genre": [
+        "世界音樂融合"
+      ],
+      "spotify_track_id": "0InYOQQHeBIIMySjQJbxCv",
+      "spotify_url": "https://open.spotify.com/track/0InYOQQHeBIIMySjQJbxCv",
+      "threads_url": "https://www.threads.com/@subie_make_rumble/post/DecHYC-D61y",
+      "recommendation": "原住民語歌詞結合拉丁 reggaeton 節奏與電子製作，傳統語彙落在現代舞曲律動上。",
+      "discovered_at": "2026-12-24T21:01:28+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "e39b237a-418f-5dee-8fb7-9bbfe2b84896",
+      "song_title": "Morvarid (Pearl)",
+      "artist": "Ardeshir Farah",
+      "album": null,
+      "version": null,
+      "genre": [
+        "器樂",
+        "拉丁木吉他"
+      ],
+      "spotify_track_id": "2MsCGJ8TP8b7tJTh8u3DAk",
+      "spotify_url": "https://open.spotify.com/track/2MsCGJ8TP8b7tJTh8u3DAk",
+      "threads_url": null,
+      "recommendation": "拉丁器樂編制，以表現力強的木吉他旋律與活潑節奏為主。",
+      "discovered_at": "2026-12-24T21:01:28+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "fcd78527-ce90-573f-a02f-9062ed89dcaa",
+      "song_title": "Crags of Tumbledown Mountain",
+      "artist": "The Pipes and Drums of the 2nd Battalion Scots Guards",
+      "album": null,
+      "version": null,
+      "genre": [
+        "器樂",
+        "蘇格蘭風笛軍樂"
+      ],
+      "spotify_track_id": "7whh5DCpiy8IOMp9HasXsv",
+      "spotify_url": "https://open.spotify.com/track/7whh5DCpiy8IOMp9HasXsv",
+      "threads_url": null,
+      "recommendation": "蘇格蘭風笛與鼓隊加軍樂團的紀念曲編制，風笛旋律在軍鼓節奏上推進。",
+      "discovered_at": "2026-12-24T21:01:31+08:00",
+      "status": "pending",
+      "is_test": false
     }
   ]
 }
