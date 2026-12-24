@@ -3456,6 +3456,295 @@
       "discovered_at": "2026-12-23T09:04:50+08:00",
       "status": "pending",
       "is_test": false
+    },
+    {
+      "id": "c97a8ea2-5663-5afe-a890-d45bbfc3aaa5",
+      "song_title": "Part of Me",
+      "artist": "sydneypotato",
+      "album": null,
+      "version": null,
+      "genre": [
+        "華語獨立流行"
+      ],
+      "spotify_track_id": "7dh6FDCTVD6eMj0vI0nfAS",
+      "spotify_url": "https://open.spotify.com/track/7dh6FDCTVD6eMj0vI0nfAS",
+      "threads_url": "https://www.threads.com/@chiayi____/post/DguRPkPEogz",
+      "recommendation": "唱作人自寫自製的獨立流行，唱腔親密貼近、旋律線條柔和，情緒以思念與距離感慢慢堆疊而非大開大闔。",
+      "discovered_at": "2026-12-23T21:04:03+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "7e7bcd05-2bf3-5fc5-8905-236c8a91f3fc",
+      "song_title": "說好一起到老",
+      "artist": "黃烱銘Jiong",
+      "album": null,
+      "version": null,
+      "genre": [
+        "民謠唱作"
+      ],
+      "spotify_track_id": "0b4P3mBGyQ2MjXscxCj7Cu",
+      "spotify_url": "https://open.spotify.com/track/0b4P3mBGyQ2MjXscxCj7Cu",
+      "threads_url": "https://www.threads.com/@jiazhen0803/post/DhSpYHln7SU",
+      "recommendation": "以溫柔唱腔與抓耳副歌為核心的華語唱作情歌，編曲走向簡潔抒情，靠旋律記憶點推進。",
+      "discovered_at": "2026-12-23T21:04:03+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "f706f695-f857-5707-bed1-5f2f0c814167",
+      "song_title": "Love Conquers All",
+      "artist": "Deep Purple",
+      "album": null,
+      "version": null,
+      "genre": [
+        "硬式搖滾"
+      ],
+      "spotify_track_id": "0Q7sFMIqfp3eMtjF3w3S6F",
+      "spotify_url": "https://open.spotify.com/track/0Q7sFMIqfp3eMtjF3w3S6F",
+      "threads_url": "https://www.threads.com/@bianca.theexplorer/post/Dg3fEWoGvvN",
+      "recommendation": "Deep Purple 少見的慢板抒情搖滾，風琴與吉他鋪底、主唱以收斂的嗓音唱旋律，律動沉穩不疾不徐。",
+      "discovered_at": "2026-12-23T21:04:03+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "933afb03-03d7-5267-92ce-46f9e8a2e5fa",
+      "song_title": "This Must Be the Place (Naive Melody) - 2005 Remaster",
+      "artist": "Talking Heads",
+      "album": null,
+      "version": "2005 Remaster",
+      "genre": [
+        "新浪潮搖滾"
+      ],
+      "spotify_track_id": "6aBUnkXuCEQQHAlTokv9or",
+      "spotify_url": "https://open.spotify.com/track/6aBUnkXuCEQQHAlTokv9or",
+      "threads_url": "https://www.threads.com/@bianca.theexplorer/post/Dg3fEWoGvvN",
+      "recommendation": "循環的合成器貝斯線與溫暖的鼓機律動托著 David Byrne 真摯直白的唱腔，是新浪潮裡最溫柔的一面。",
+      "discovered_at": "2026-12-23T21:04:03+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "dbc4bc06-1fbb-5fae-a30a-7aeef3902fea",
+      "song_title": "Unintended",
+      "artist": "Muse",
+      "album": null,
+      "version": null,
+      "genre": [
+        "另類搖滾"
+      ],
+      "spotify_track_id": "6kyxQuFD38mo4S3urD2Wkw",
+      "spotify_url": "https://open.spotify.com/track/6kyxQuFD38mo4S3urD2Wkw",
+      "threads_url": "https://www.threads.com/@bianca.theexplorer/post/Dg3fEWoGvvN",
+      "recommendation": "鋼琴琶音與輕聲假音構成的安靜抒情曲，編曲極簡、留白多，和 Muse 後期的磅礴風格形成對比。",
+      "discovered_at": "2026-12-23T21:04:03+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "aa673365-337d-52bf-abb1-4dffc0ea84d9",
+      "song_title": "Romeo And Juliet",
+      "artist": "Dire Straits",
+      "album": null,
+      "version": null,
+      "genre": [
+        "根源搖滾"
+      ],
+      "spotify_track_id": "0PNt5WTw092eED0ru9SuIp",
+      "spotify_url": "https://open.spotify.com/track/0PNt5WTw092eED0ru9SuIp",
+      "threads_url": "https://www.threads.com/@itsmeagaindon/post/Dg4pe6ek2Kg",
+      "recommendation": "Mark Knopfler 指彈吉他琶音貫穿全曲，半說半唱的低沉嗓音配上緩慢推進的節奏組，敘事感強。",
+      "discovered_at": "2026-12-23T21:04:03+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "69bc6710-c619-54d4-81f4-0aa66d2a78d2",
+      "song_title": "Everything Will Flow",
+      "artist": "Suede",
+      "album": null,
+      "version": null,
+      "genre": [
+        "英倫搖滾"
+      ],
+      "spotify_track_id": "0YXGcX1WyItr2nVCvkXaI9",
+      "spotify_url": "https://open.spotify.com/track/0YXGcX1WyItr2nVCvkXaI9",
+      "threads_url": "https://www.threads.com/@bianca.theexplorer/post/Dg3fEWoGvvN",
+      "recommendation": "弦樂與合成器鋪出華麗底色，Brett Anderson 以拖長的唱腔滑過旋律，是英倫搖滾偏抒情夢幻的一面。",
+      "discovered_at": "2026-12-23T21:04:03+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "a85b1045-a1bf-525c-b57c-7a70e110c975",
+      "song_title": "When I Grow Up - 2018 Remaster",
+      "artist": "Garbage",
+      "album": null,
+      "version": "2018 Remaster",
+      "genre": [
+        "另類搖滾"
+      ],
+      "spotify_track_id": "4XDKSWhf9qoEpntMAzPnTF",
+      "spotify_url": "https://open.spotify.com/track/4XDKSWhf9qoEpntMAzPnTF",
+      "threads_url": "https://www.threads.com/@bianca.theexplorer/post/Dg3fEWoGvvN",
+      "recommendation": "明亮的吉他 riff 搭電子節拍與取樣質感，Shirley Manson 的唱腔冷冽又帶挑釁，是九零另類搖滾的典型聲音。",
+      "discovered_at": "2026-12-23T21:04:03+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "7800a94a-4c13-5afa-9e09-9cd5e5e74edf",
+      "song_title": "Kate",
+      "artist": "Xiaofan 孫曉凡",
+      "album": null,
+      "version": null,
+      "genre": [
+        "華語獨立流行"
+      ],
+      "spotify_track_id": "6akGXdMpwHyqTUws5GfO3I",
+      "spotify_url": "https://open.spotify.com/track/6akGXdMpwHyqTUws5GfO3I",
+      "threads_url": "https://www.threads.com/@bye_blue_ikuma/post/DhSrVS2iGAm",
+      "recommendation": "合成器與鋼琴交織的編曲，帶爵士和聲、新古典線條與數學搖滾式的節奏轉折，唱腔清亮而克制，整體清新通透（依分享者品鑑描述）。",
+      "discovered_at": "2026-12-24T09:03:07+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "336e34a2-6dc5-5dd4-8672-53e38db7f441",
+      "song_title": "Throw Smile",
+      "artist": "loopdrape",
+      "album": null,
+      "version": null,
+      "genre": [
+        "shoegaze"
+      ],
+      "spotify_track_id": "0fqOtkh1lpHyoxeuHJUryB",
+      "spotify_url": "https://open.spotify.com/track/0fqOtkh1lpHyoxeuHJUryB",
+      "threads_url": "https://www.threads.com/@loopdrape/post/DhT9argDz0G",
+      "recommendation": "被收進 synthpop／postpunk／darkwave／shoegaze 主題歌單的一首，依分享者的歌單標籤，聽感是合成器底噪與吉他牆交疊的陰鬱夢境感。",
+      "discovered_at": "2026-12-24T09:03:10+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "9b943004-c526-5284-997a-d9893ee9a655",
+      "song_title": "Olsen olsen",
+      "artist": "Sigur Rós",
+      "album": null,
+      "version": null,
+      "genre": [
+        "後搖滾"
+      ],
+      "spotify_track_id": "0S9w3jx4cO9rSBcGwB16in",
+      "spotify_url": "https://open.spotify.com/track/0S9w3jx4cO9rSBcGwB16in",
+      "threads_url": "https://www.threads.com/@chyyac/post/DeAGvaLkq1M",
+      "recommendation": "弓弦拉奏吉他的長音底噪上，假聲吟唱如咒語般重複，鼓組在後段才緩緩推進，靠音牆層層堆疊出緩慢而巨大的情緒爬升。",
+      "discovered_at": "2026-12-24T09:03:12+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "5f2a2dfa-4bfb-50ea-9ac1-74e674577acb",
+      "song_title": "Gamma",
+      "artist": "Esbjörn Svensson",
+      "album": null,
+      "version": null,
+      "genre": [
+        "現代爵士"
+      ],
+      "spotify_track_id": "4SMsEJZnh1cNLhQ0SewYkK",
+      "spotify_url": "https://open.spotify.com/track/4SMsEJZnh1cNLhQ0SewYkK",
+      "threads_url": null,
+      "recommendation": "遺作專輯《Home. S.》中的獨奏鋼琴曲，留白多、觸鍵輕，旋律在極簡的和聲進行上緩慢展開，是偏室內樂氣質的現代爵士鋼琴。",
+      "discovered_at": "2026-12-24T09:03:15+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "6e210343-c63f-557a-b914-fb72809dd551",
+      "song_title": "Bluehawk",
+      "artist": "Thelonious Monk",
+      "album": null,
+      "version": null,
+      "genre": [
+        "咆勃爵士"
+      ],
+      "spotify_track_id": "5xEQL7t7ENXoVzr0byKUIt",
+      "spotify_url": "https://open.spotify.com/track/5xEQL7t7ENXoVzr0byKUIt",
+      "threads_url": null,
+      "recommendation": "Monk 標誌性的跳躍式鋼琴和聲與切分節奏，管樂主題短促俐落，整首在歪斜卻精準的律動裡推進。",
+      "discovered_at": "2026-12-24T09:03:17+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "ef48fa73-41d3-5562-a642-a951b6c690e0",
+      "song_title": "Monk's Point",
+      "artist": "Thelonious Monk",
+      "album": null,
+      "version": null,
+      "genre": [
+        "咆勃爵士"
+      ],
+      "spotify_track_id": "4yaXmRVOjJP2pS0yycxcVO",
+      "spotify_url": "https://open.spotify.com/track/4yaXmRVOjJP2pS0yycxcVO",
+      "threads_url": null,
+      "recommendation": "短小精悍的四重奏曲，鋼琴以不協和的敲擊式和弦與薩克斯的切分樂句互相挑釁，是 Monk 作曲幽默感的代表作之一。",
+      "discovered_at": "2026-12-24T09:03:21+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "476a7923-84fa-5f49-8e38-1cf964b81e6f",
+      "song_title": "Midnight Signals",
+      "artist": "BTOW",
+      "album": null,
+      "version": null,
+      "genre": [
+        "氛圍電子"
+      ],
+      "spotify_track_id": "6vKxq6phkSE0gWAlKc7AaZ",
+      "spotify_url": "https://open.spotify.com/track/6vKxq6phkSE0gWAlKc7AaZ",
+      "threads_url": null,
+      "recommendation": "氛圍電子專輯《The Shape of Silence》中的一首（依分享者推薦脈絡），以緩慢鋪展的合成器音景與留白營造夜間訊號般的漂浮感。",
+      "discovered_at": "2026-12-24T09:03:24+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "ba01f5d6-f828-5b4b-9f87-22c5b7ac3c71",
+      "song_title": "Still Here",
+      "artist": "BTOW",
+      "album": null,
+      "version": null,
+      "genre": [
+        "氛圍電子"
+      ],
+      "spotify_track_id": "4hZvgpjqFxL8zyVOU8D0ne",
+      "spotify_url": "https://open.spotify.com/track/4hZvgpjqFxL8zyVOU8D0ne",
+      "threads_url": null,
+      "recommendation": "同專輯的另一首氛圍電子，合成器長音與稀疏的節奏脈衝交疊，聽感偏冥想式的靜止與延續（依分享者推薦脈絡）。",
+      "discovered_at": "2026-12-24T09:03:27+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "722fcb01-abaa-593b-97ef-c89829ad130a",
+      "song_title": "The Furrows End",
+      "artist": "Gordon Pattullo With His All Star Band",
+      "album": null,
+      "version": null,
+      "genre": [
+        "民謠器樂"
+      ],
+      "spotify_track_id": "6mc0UzT0wEP2WRsh53tEKA",
+      "spotify_url": "https://open.spotify.com/track/6mc0UzT0wEP2WRsh53tEKA",
+      "threads_url": null,
+      "recommendation": "以手風琴領奏的蘇格蘭民謠舞曲，旋律明快、節奏帶舞步感，樂團伴奏烘托出鄉村舞會的熱鬧氣氛。",
+      "discovered_at": "2026-12-24T09:03:30+08:00",
+      "status": "pending",
+      "is_test": false
     }
   ]
 }
