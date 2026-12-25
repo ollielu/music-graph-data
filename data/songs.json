@@ -3901,6 +3901,93 @@
       "discovered_at": "2026-12-24T21:01:31+08:00",
       "status": "pending",
       "is_test": false
+    },
+    {
+      "id": "44f9b335-eb66-5ab3-b778-943b7b9354e0",
+      "song_title": "南方 South",
+      "artist": "文雀",
+      "album": null,
+      "version": null,
+      "genre": [
+        "後搖滾"
+      ],
+      "spotify_track_id": "5IMU9MB5B2ZVDLC1lJ1zo6",
+      "spotify_url": "https://open.spotify.com/track/5IMU9MB5B2ZVDLC1lJ1zo6",
+      "threads_url": "https://www.threads.com/@phybobilee/post/DDI8gLHS_1j",
+      "recommendation": "中國後搖樂團文雀的器樂曲，乾淨吉他琶音反覆堆疊、鼓組緩步推進，靠音量與層次累積情緒而非副歌。",
+      "discovered_at": "2026-12-25T09:04:41+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "46593b23-218f-597a-9086-f1f35a9c5ac3",
+      "song_title": "Home for Christmas",
+      "artist": "The Graystones",
+      "album": null,
+      "version": null,
+      "genre": [
+        "民謠",
+        "聖誕歌曲"
+      ],
+      "spotify_track_id": "270yaIcQPB0DefD26Pue8v",
+      "spotify_url": "https://open.spotify.com/track/270yaIcQPB0DefD26Pue8v",
+      "threads_url": null,
+      "recommendation": "都柏林街頭藝人出身的獨立團體，以原聲樂器與人聲合唱為主的節慶民謠，編制樸素、旋律直接。",
+      "discovered_at": "2026-12-25T09:04:41+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "d26ee32e-5b14-51ba-8b6f-20ba38827e84",
+      "song_title": "Fairytale of New York (feat. Kirsty MacColl)",
+      "artist": "The Pogues",
+      "album": null,
+      "version": null,
+      "genre": [
+        "民謠龐克"
+      ],
+      "spotify_track_id": "3VTNVsTTu05dmTsVFrmGpK",
+      "spotify_url": "https://open.spotify.com/track/3VTNVsTTu05dmTsVFrmGpK",
+      "threads_url": "https://www.threads.com/@gxclayton/post/DhWjITkJdag",
+      "recommendation": "愛爾蘭傳統樂器（錫哨、曼陀林、手風琴）配上龐克式的粗糙唱腔，男女對唱互相吐槽的敘事聖誕歌。",
+      "discovered_at": "2026-12-25T09:04:45+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "6add9228-6ede-5070-a2cc-12e7d73b3155",
+      "song_title": "ACE COMBAT 8: WINGS OF THEVE Main Theme - Everflow",
+      "artist": "PROJECT ACES, Bandai Namco Game Music",
+      "album": null,
+      "version": null,
+      "genre": [
+        "配樂",
+        "遊戲主題曲"
+      ],
+      "spotify_track_id": "6b6VMblT0uECqqifTi4o7H",
+      "spotify_url": "https://open.spotify.com/track/6b6VMblT0uECqqifTi4o7H",
+      "threads_url": null,
+      "recommendation": "空戰遊戲主題曲，管弦樂銅管與弦樂旋律線壓在搖滾節奏組上推進，氣勢偏壯闊的飛行感。",
+      "discovered_at": "2026-12-25T09:04:45+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "6e7a5742-4369-5696-8088-3ef3f1f773f8",
+      "song_title": "Aurora",
+      "artist": "BUMP OF CHICKEN",
+      "album": null,
+      "version": null,
+      "genre": [
+        "另類搖滾"
+      ],
+      "spotify_track_id": "3hrplYBqjpNFQrdoOgRAPV",
+      "spotify_url": "https://open.spotify.com/track/3hrplYBqjpNFQrdoOgRAPV",
+      "threads_url": "https://www.threads.com/@shakkk_kkke.01111115/post/DgplDaYmloy",
+      "recommendation": "明亮的吉他琶音與穩定鼓組打底，藤原基央清亮高音唱出開闊的旋律線，前奏的層次感是亮點。",
+      "discovered_at": "2026-12-25T09:04:48+08:00",
+      "status": "pending",
+      "is_test": false
     }
   ]
 }
