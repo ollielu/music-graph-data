@@ -3988,6 +3988,176 @@
       "discovered_at": "2026-12-25T09:04:48+08:00",
       "status": "pending",
       "is_test": false
+    },
+    {
+      "id": "0281f10e-6ae1-51e0-92ce-6c3d7e39471f",
+      "song_title": "鏡面の波",
+      "artist": "YURiKA",
+      "album": null,
+      "version": null,
+      "genre": [
+        "動畫主題曲"
+      ],
+      "spotify_track_id": "17pYAFEZjKZFU5PHiUMzqx",
+      "spotify_url": "https://open.spotify.com/track/17pYAFEZjKZFU5PHiUMzqx",
+      "threads_url": "https://www.threads.com/@game.ah87/post/DQBsKyfk2cm",
+      "recommendation": "鋼琴與弦樂鋪陳上疊複雜節奏的樂團編制，清亮女聲主導旋律，帶數學搖滾式的節拍變化（依藝人既有風格推測）。",
+      "discovered_at": "2026-12-25T21:01:22+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "00df3028-6769-5df8-b1e4-7be917d50128",
+      "song_title": "Take My Breath",
+      "artist": "Birds Of Passage",
+      "album": null,
+      "version": null,
+      "genre": [
+        "ambient 氛圍"
+      ],
+      "spotify_track_id": "7kB0VPgnGwcd9wF920M3Uo",
+      "spotify_url": "https://open.spotify.com/track/7kB0VPgnGwcd9wF920M3Uo",
+      "threads_url": "https://www.threads.com/@1000albumproject/post/DhX04JVFhxZ",
+      "recommendation": "冰冷緩慢的 drone 底層上漂浮幾乎聽不清的人聲，空靈而帶寒意（依分享者描述）。",
+      "discovered_at": "2026-12-25T21:01:22+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "af1f93b1-acc2-50a6-85bb-8f4f8292109c",
+      "song_title": "Santa Baby (with Henri René & His Orchestra)",
+      "artist": "Eartha Kitt",
+      "album": null,
+      "version": null,
+      "genre": [
+        "爵士人聲"
+      ],
+      "spotify_track_id": "1foCxQtxBweJtZmdxhEHVO",
+      "spotify_url": "https://open.spotify.com/track/1foCxQtxBweJtZmdxhEHVO",
+      "threads_url": null,
+      "recommendation": "慵懶、帶戲劇感的女聲貼著輕盈爵士樂團伴奏演唱，咬字與停頓充滿挑逗式的節奏感。",
+      "discovered_at": "2026-12-25T21:01:24+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "b6bf7f2c-22fe-5ebb-9cbe-09f7b7744082",
+      "song_title": "Minnie The Moocher",
+      "artist": "Cab Calloway",
+      "album": null,
+      "version": null,
+      "genre": [
+        "爵士搖擺"
+      ],
+      "spotify_track_id": "75KTx0hIldbW0mfIlXA5VH",
+      "spotify_url": "https://open.spotify.com/track/75KTx0hIldbW0mfIlXA5VH",
+      "threads_url": null,
+      "recommendation": "大樂團銅管與 Calloway 的呼喊式唱腔互相呼應，scat 段落與回應式合唱讓 groove 帶有現場秀場感。",
+      "discovered_at": "2026-12-25T21:01:27+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "0b18e6de-a186-5581-b877-07013526f3be",
+      "song_title": "White Room",
+      "artist": "Cream",
+      "album": null,
+      "version": null,
+      "genre": [
+        "迷幻搖滾"
+      ],
+      "spotify_track_id": "3Xls4cNOwy01dtrNXb1inG",
+      "spotify_url": "https://open.spotify.com/track/3Xls4cNOwy01dtrNXb1inG",
+      "threads_url": null,
+      "recommendation": "wah-wah 吉他與厚重鼓組推著緩慢而陰鬱的律動，高亢人聲在藍調搖滾編曲上拉出迷幻張力。",
+      "discovered_at": "2026-12-25T21:01:28+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "0c89920b-ec0e-53bb-81b4-7b51d8a9601e",
+      "song_title": "Close to the Edge: i. The Solid Time of Change, ii. Total Mass Retain, iii. I Get up I Get Down, iv. Seasons of Man - 2025 Remaster",
+      "artist": "Yes",
+      "album": null,
+      "version": "2025 Remaster",
+      "genre": [
+        "前衛搖滾"
+      ],
+      "spotify_track_id": "1WBo4U3SnPN49I5lOESmYk",
+      "spotify_url": "https://open.spotify.com/track/1WBo4U3SnPN49I5lOESmYk",
+      "threads_url": null,
+      "recommendation": "長篇組曲以鍵盤、吉他與複雜節拍層層推進，多聲部和聲與段落轉換構成交響式的前衛搖滾編曲。",
+      "discovered_at": "2026-12-25T21:01:28+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "2ded0b46-32c5-5367-9433-035d97cd4249",
+      "song_title": "Gimme Back My Bullets",
+      "artist": "Lynyrd Skynyrd",
+      "album": null,
+      "version": null,
+      "genre": [
+        "南方搖滾"
+      ],
+      "spotify_track_id": "02UFwtmJ0ogLQWMx43Okuh",
+      "spotify_url": "https://open.spotify.com/track/02UFwtmJ0ogLQWMx43Okuh",
+      "threads_url": null,
+      "recommendation": "雙吉他 riff 與直截了當的鼓組 groove 支撐粗獷男聲，藍調搖滾骨架帶有南方酒吧現場感。",
+      "discovered_at": "2026-12-25T21:01:31+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "4eff3ae3-f208-5fdf-a738-2b09bc638e33",
+      "song_title": "The Slider",
+      "artist": "T. Rex",
+      "album": null,
+      "version": null,
+      "genre": [
+        "華麗搖滾"
+      ],
+      "spotify_track_id": "5qjMccDPyynG6EfBtEBcH0",
+      "spotify_url": "https://open.spotify.com/track/5qjMccDPyynG6EfBtEBcH0",
+      "threads_url": null,
+      "recommendation": "Marc Bolan 慵懶的唱腔貼著簡單而性感的吉他 riff 與弦樂鋪底，groove 鬆弛卻帶有華麗搖滾的光澤。",
+      "discovered_at": "2026-12-25T21:01:34+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "eec562b2-ee36-5211-846e-60efdd4ec8ef",
+      "song_title": "Hocus Pocus",
+      "artist": "Focus",
+      "album": null,
+      "version": null,
+      "genre": [
+        "前衛搖滾"
+      ],
+      "spotify_track_id": "2jclgVzDd4ckghHiy9rNr7",
+      "spotify_url": "https://open.spotify.com/track/2jclgVzDd4ckghHiy9rNr7",
+      "threads_url": null,
+      "recommendation": "高速吉他與長笛式旋律交錯，約德爾式人聲段落與緊湊鼓組讓器樂編曲充滿戲劇性跳躍。",
+      "discovered_at": "2026-12-25T21:01:37+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "a0064df9-70b4-55ad-9289-9bd8cb209828",
+      "song_title": "Working in the Coal Mine",
+      "artist": "Lee Dorsey",
+      "album": null,
+      "version": null,
+      "genre": [
+        "紐奧良 R&B"
+      ],
+      "spotify_track_id": "5GR1Jj5ahZtoR6WqyM5LP4",
+      "spotify_url": "https://open.spotify.com/track/5GR1Jj5ahZtoR6WqyM5LP4",
+      "threads_url": null,
+      "recommendation": "輕快的鋼琴與節奏組打出彈跳 groove，平實的唱腔與合唱回應讓歌曲帶有工作歌式的律動。",
+      "discovered_at": "2026-12-25T21:01:37+08:00",
+      "status": "pending",
+      "is_test": false
     }
   ]
 }
