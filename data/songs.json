@@ -4158,6 +4158,130 @@
       "discovered_at": "2026-12-25T21:01:37+08:00",
       "status": "pending",
       "is_test": false
+    },
+    {
+      "id": "9b064b42-b2ef-5321-b566-b117eac4914f",
+      "song_title": "Barely Human",
+      "artist": "Flywheel",
+      "album": null,
+      "version": null,
+      "genre": [
+        "獨立搖滾",
+        "shoegaze"
+      ],
+      "spotify_track_id": "7h7ypEn26wesY1QVpCwuFo",
+      "spotify_url": "https://open.spotify.com/track/7h7ypEn26wesY1QVpCwuFo",
+      "threads_url": "https://www.threads.com/@beachhouse.blog/post/DhZCpgQGC89",
+      "recommendation": "粗糲的 shoegaze 吉他音牆疊上帶俱樂部感的節拍與 rave 式 break，噪音與舞曲律動並行。",
+      "discovered_at": "2026-12-26T09:03:30+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "130252b0-bf60-5bc5-843e-105372e31df2",
+      "song_title": "Lines in the Sand",
+      "artist": "Dream Theater",
+      "album": null,
+      "version": null,
+      "genre": [
+        "前衛金屬"
+      ],
+      "spotify_track_id": "6xZ6yd2vcUaQAhPt7V1whk",
+      "spotify_url": "https://open.spotify.com/track/6xZ6yd2vcUaQAhPt7V1whk",
+      "threads_url": null,
+      "recommendation": "12 分鐘長曲，鍵盤鋪陳與吉他 solo 交替推進，段落起伏大。",
+      "discovered_at": "2026-12-26T09:03:33+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "47f6151e-4554-5b75-8bf1-b14fc659c872",
+      "song_title": "Torero",
+      "artist": "Renato Carosone",
+      "album": null,
+      "version": null,
+      "genre": [
+        "爵士搖擺",
+        "拿坡里歌謠"
+      ],
+      "spotify_track_id": "4WYuMKraMkUorvJf1oKxt7",
+      "spotify_url": "https://open.spotify.com/track/4WYuMKraMkUorvJf1oKxt7",
+      "threads_url": null,
+      "recommendation": "鋼琴與銅管帶動的 mambo 律動，配上 Carosone 招牌的詼諧唱腔。",
+      "discovered_at": "2026-12-26T09:03:36+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "5fa3ebdd-5e00-5fef-9c6e-de920e017562",
+      "song_title": "Tu Vuo Fà L'Americano",
+      "artist": "Renato Carosone",
+      "album": null,
+      "version": null,
+      "genre": [
+        "爵士搖擺",
+        "拿坡里歌謠"
+      ],
+      "spotify_track_id": "7HgG6kaNPUltGHFP6aIS4L",
+      "spotify_url": "https://open.spotify.com/track/7HgG6kaNPUltGHFP6aIS4L",
+      "threads_url": null,
+      "recommendation": "swing 節奏配拿坡里方言諷刺歌詞，鋼琴 riff 與管樂呼應。",
+      "discovered_at": "2026-12-26T09:03:39+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "73397e1d-2d78-5ca4-8cd8-2a7c397d8948",
+      "song_title": "Walkin Light",
+      "artist": "K1",
+      "album": null,
+      "version": null,
+      "genre": [
+        "地下嘻哈"
+      ],
+      "spotify_track_id": "3B3qrOpgpyVEGKcgBGhSfu",
+      "spotify_url": "https://open.spotify.com/track/3B3qrOpgpyVEGKcgBGhSfu",
+      "threads_url": null,
+      "recommendation": "Carol City 獨立饒舌歌手作品（依分享脈絡歸類），以饒舌人聲主導。",
+      "discovered_at": "2026-12-26T09:03:42+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "3a241a08-2c21-5962-ae38-448ce72fca79",
+      "song_title": "New Year, Same Old Dancefloor",
+      "artist": "Wayne Holden",
+      "album": null,
+      "version": null,
+      "genre": [
+        "靈魂樂",
+        "Northern Soul"
+      ],
+      "spotify_track_id": "7GO3z3gOP7Cy80aNctQAmJ",
+      "spotify_url": "https://open.spotify.com/track/7GO3z3gOP7Cy80aNctQAmJ",
+      "threads_url": null,
+      "recommendation": "分享者自述為 Northern Soul stomper，快節奏舞池靈魂樂取向。",
+      "discovered_at": "2026-12-26T09:03:45+08:00",
+      "status": "pending",
+      "is_test": false
+    },
+    {
+      "id": "c3da375a-46a3-5868-9f98-ea669c56a8a8",
+      "song_title": "Don't Wake Me Up",
+      "artist": "MBX HOUSE PROJECT",
+      "album": null,
+      "version": null,
+      "genre": [
+        "電子",
+        "House"
+      ],
+      "spotify_track_id": "2rOjoSMsvXwkVhpCdPl4cH",
+      "spotify_url": "https://open.spotify.com/track/2rOjoSMsvXwkVhpCdPl4cH",
+      "threads_url": null,
+      "recommendation": "House project 名義發行、feat. Nico Double X，四四拍舞曲取向（依專案定位歸類）。",
+      "discovered_at": "2026-12-26T09:03:45+08:00",
+      "status": "pending",
+      "is_test": false
     }
   ]
 }
